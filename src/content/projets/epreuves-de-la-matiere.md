@@ -3,49 +3,56 @@ title: Épreuves de la matière
 client: bnf
 categories:
   - signaletique
-year: 2023
+year: '2023'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere2.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Titre et texte d'introduction
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere3.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Titre de section
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere4.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Texte de section
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere5.xlarge.jpg
+    cover: false
+    layout: full
+    caption: Dans l'exposition
     width: 2560
     height: 1707
-    caption: Dans l'exposition
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere6.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Dans l'exposition
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere7.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Cartel (transfert sérigraphique)
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere8.xlarge.jpg
+    caption: Cartel (transfert sérigraphique)
     width: 2560
     height: 1707
-    caption: Œuvre “À la recherche de Stella”, Alain Fleischer
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/matiere8.xlarge.jpg
+    cover: false
     layout: full
+    caption: Œuvre “À la recherche de Stella”, Alain Fleischer
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Signalétique de l'exposition “Épreuves de la matière. La photographie contemporaine et ses métamorphoses”. 
 Commissariat : Héloïse Conesa
 Scénographie : Scénografia
-Octobre 2023
