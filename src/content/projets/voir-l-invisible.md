@@ -3,33 +3,37 @@ title: Voir l'invisible
 client: mir
 categories:
   - signaletique
-year: 2025
+year: '2025'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/invisible1.xlarge.jpg
-    cover: true
-    width: 2560
-    height: 1707
+    cover: false
+    layout: full
     caption: Affiche de l'exposition
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/invisible2.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: true
+    layout: half
     caption: "Signalétique : entrée de l'exposition"
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/invisible3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Signalétique
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/invisible4.xlarge.jpg
+    caption: Signalétique
     width: 2560
     height: 1707
-    caption: "Signalétique : cartel"
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/invisible4.xlarge.jpg
+    cover: false
     layout: full
+    caption: 'Signalétique : cartel'
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Identité graphique de l'exposition : communication, signalétique et album.
 Commissariat : Lucienne Peiry
-Janvier 2025
