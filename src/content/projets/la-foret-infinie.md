@@ -3,52 +3,58 @@ title: La Forêt infinie
 client: centre-pompidou
 categories:
   - edition
-year: 2022
+year: '2022'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: |-
       22,5 x 29,5 cm
       relié, 32 pages
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants2.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: |-
       22,5 x 29,5 cm
       relié, 32 pages
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants3.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: |-
       22,5 x 29,5 cm
       relié, 32 pages
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants4.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: |-
-      22,5 x 29,5 cm
-      relié, 32 pages
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants5.xlarge.jpg
-    width: 2560
-    height: 1707
     caption: |-
       22,5 x 29,5 cm
       relié, 32 pages
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants6.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Lettrine dessinée par Gérard Garouste
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants5.xlarge.jpg
+    cover: false
     layout: half
+    caption: |-
+      22,5 x 29,5 cm
+      relié, 32 pages
+    width: 2560
+    height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_enfants6.xlarge.jpg
+    cover: false
+    layout: half
+    caption: Lettrine dessinée par Gérard Garouste
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Album pour enfants illustré par Gérard Garouste à l'occasion de sa rétrospective au Centre Pompidou
-Septembre 2022
