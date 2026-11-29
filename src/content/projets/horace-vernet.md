@@ -3,54 +3,62 @@ title: Horace Vernet
 client: chateau-de-versailles
 categories:
   - signaletique
-year: 2023
+year: '2023'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Sérigraphie du titre de l'exposition par Œil de Lynx
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet2.xlarge.jpg
+    cover: false
+    layout: half
+    caption: Textes de salles
     width: 2560
     height: 1707
-    caption: Textes de salles
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet3.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Textes de salles (sérigraphie)
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet11.xlarge.jpg
+    cover: false
+    layout: full
+    caption: Textes de salles
     width: 2560
     height: 1707
-    caption: Textes de salles
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet4.xlarge.jpg
+    cover: false
+    layout: half
+    caption: Textes de salles
     width: 2560
     height: 1707
-    caption: Textes de salles
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet5.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Textes de salles
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet6.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Cartel (sérigraphie)
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet9.xlarge.jpg
+    caption: Cartel (sérigraphie)
     width: 2560
     height: 1707
-    caption: Cartel
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet9.xlarge.jpg
+    cover: false
     layout: half
+    caption: Cartel
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Signalétique de l'exposition “Horace Vernet”.
 Commissariat : Valérie Bajou
 Scénographie : Antoine Fontaine, Roland Fontaine et Perrine Villemur
-Novembre 2023
