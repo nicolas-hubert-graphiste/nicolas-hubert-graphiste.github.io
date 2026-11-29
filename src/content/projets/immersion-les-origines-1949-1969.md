@@ -58,4 +58,3 @@ draft: false
 ---
 
 Catalogue de l'exposition au musée cantonal des beaux-arts de Lausanne, en coédition avec Hazan. Sous la direction de Choghakate Kazarian et Camille Lévêque-Claudet
-Octobre 2023
