@@ -3,37 +3,42 @@ title: Affiches
 client: association-swane
 categories:
   - identite
-year: 2020
+year: '2020'
 designers:
   - nh
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/affiches_swane1.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-bc984812b22e.original.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Affiche jaune
-    layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/affiches_swane2.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-883433186874.original.jpg
+    cover: false
+    layout: half
     caption: Affiche rose
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/affiches_swane3.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-3e0c098cec73.original.jpg
+    cover: false
+    layout: half
     caption: Affiche orange
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/affiches_swane4.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Affiche bleue
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-502ab1ad06cc.original.jpg
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/affiches_swane5.xlarge.jpg
+    caption: Affiche bleue
     width: 2560
     height: 1707
-    caption: Affiche verte
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-17f65245abf4.original.jpg
+    cover: false
     layout: half
+    caption: Affiche verte
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Campagne d'affichage, Paris et banlieue
-été 2020
