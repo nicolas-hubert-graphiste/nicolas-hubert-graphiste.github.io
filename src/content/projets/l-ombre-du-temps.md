@@ -3,37 +3,43 @@ title: L'ombre du temps
 client: jeu-de-paume
 categories:
   - archives
-year: 2004
+year: '2004'
 designers:
   - nh
+credits: 'Format : 17 x 23 cm, broché, 140 pages'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new4.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new5.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ombre_new6.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
-credits: "Format : 17 x 23 cm, broché, 140 pages"
+order: 0
+draft: false
 ---
 
-Catalogue pour l'exposition du Jeu de Paume, en collaboration avec F.-X. Delarue
-2004
+Catalogue pour l'exposition du Jeu de Paume, en collaboration avec François-Xavier Delarue
