@@ -3,62 +3,49 @@ title: La Plume de Swane
 client: association-swane
 categories:
   - identite
-year: 2019
+year: '2019'
 designers:
   - nh
   - ab
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_2019_1.xlarge.jpg
-    cover: true
-    width: 2560
-    height: 1707
-    caption: |-
-      Refonte du magazine, 2019
-      Avec Axelle Hajduk
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-05b5031f5ba9.original.jpg
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_2019_3.xlarge.jpg
-    width: 2560
-    height: 1707
     caption: |-
       Refonte du magazine, 2019
       Avec Axelle Hajduk
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_new6.xlarge.jpg
     width: 2560
     height: 1707
-    caption: |-
-      n° 32, “Musique’
-      Couverture
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-37dd22945fd3.original.jpg
+    cover: true
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_new7.xlarge.jpg
+    caption: Refonte du magazine, Avec Axelle Hajduk
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-8db7870b6e91.original.jpg
+    cover: false
+    layout: half
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-39a155987242.original.jpg
+    cover: false
+    layout: full
+    width: 2560
+    height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-f63466441a70.original.jpg
+    cover: false
+    layout: full
     caption: |-
       n° 32, “Musique’
       Double intérieure
-    layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_new1.xlarge.jpg
     width: 2560
     height: 1707
-    caption: |-
-      Album des 10 ans. 
-      17 x 23 cm, 64 pages
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-4635ffc5056f.original.jpg
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_new2.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: |-
-      Album des 10 ans. 
-      17 x 23 cm, 64 pages
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-2c14f2955580.original.jpg
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/swane_new3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: |-
-      Album des 10 ans. 
-      17 x 23 cm, 64 pages
-    layout: full
+order: 0
+draft: false
 ---
 
-Magazine de l'association Swane réalisé avec des enfants hospitalisés. Direction artistique depuis sa création.
-depuis 2003
+Direction artistique  depuis sa création (en 2003) du magazine de l'association Swane réalisé avec des enfants hospitalisés.
