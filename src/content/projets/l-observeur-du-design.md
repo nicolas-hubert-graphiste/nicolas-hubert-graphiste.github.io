@@ -10,7 +10,7 @@ designers:
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/obs18_1.xlarge.jpg
-    cover: true
+    cover: false
     layout: full
     caption: étoiles de l'observeur du design 2018, design P. Jouin / C. Thélisson, photo Franck Parisot
     width: 2560
@@ -107,7 +107,7 @@ media:
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/obs11_new2.xlarge.jpg
-    cover: false
+    cover: true
     layout: half
     caption: carton d'invitation
     width: 2560
