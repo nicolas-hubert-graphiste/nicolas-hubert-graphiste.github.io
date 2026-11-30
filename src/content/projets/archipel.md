@@ -3,32 +3,36 @@ title: Archipel
 client: musee-d-arts-de-nantes
 categories:
   - identite
-year: 2020
+year: '2020'
 designers:
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/archipel1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Visuel de l'affiche (détail)
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/archipel2.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Carton d'invitation (recto)
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/archipel3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Carton d'invitation (verso)
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/archipel_bache.xlarge.jpg
+    caption: Carton d'invitation (verso)
     width: 2560
     height: 1707
-    caption: Bâche signalétique sur la façade du musée
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/archipel_bache.xlarge.jpg
+    cover: false
     layout: full
+    caption: Bâche signalétique sur la façade du musée
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Identité graphique et communication de l'exposition du Fonds de dotation Jean-Jacques Lebel
-mars 2020
