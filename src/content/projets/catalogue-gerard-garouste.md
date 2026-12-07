@@ -3,57 +3,68 @@ title: Catalogue Gérard Garouste
 client: centre-pompidou
 categories:
   - edition
-year: 2022
+year: '2022'
 designers:
   - nh
+credits: 'Format : 22 x 28 cm, broché, 304 pages'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal5.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal6.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal7.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal8.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal9.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal10.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal11.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal15.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal15.xlarge.jpg
+    cover: false
     layout: half
-credits: "Format : 22 x 28 cm, broché, 304 pages"
+    width: 2560
+    height: 1707
+order: 1
+draft: false
 ---
 
 Catalogue de la rétrospective Gérard Garouste, sous la direction de Sophie Duplaix
-Septembre 2022
