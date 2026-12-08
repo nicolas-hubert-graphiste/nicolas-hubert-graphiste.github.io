@@ -21,7 +21,7 @@ media:
     caption: Design de la ligne graphique de la nouvelle collection “Idées claires”, 2016
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/idees_claires_new1.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-d4825caa4fac.original.jpg
     cover: false
     layout: half
     caption: Conception des deux premières couvertures
