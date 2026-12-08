@@ -8,6 +8,7 @@ year: '2025'
 designers:
   - nh
   - ab
+credits: Format A5, 60 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-0f9c790dfc70.original.jpg
     cover: false
