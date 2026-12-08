@@ -4,39 +4,44 @@ client: lam-villeneuve-d-ascq
 categories:
   - edition
   - identite
-year: 2018
+year: '2018'
 designers:
   - nh
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/guides_2018_1b.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-36fae2f8631b.original.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: |-
       Guides de visite
       10,5 x 15 cm
-    layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/guides_2018_2b.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-b58065540903.original.jpg
+    cover: false
+    layout: half
     caption: Guide exposition Rodin et la danse
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/guides_2018_3b.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-82c4eeae86ec.original.jpg
+    cover: false
+    layout: half
     caption: Guide exposition Rodin et la danse
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/guides_2018_6.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Guide de visite
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-181e9874e5f0.original.jpg
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/guides_2018_7.xlarge.jpg
+    caption: Guide de visite
     width: 2560
     height: 1707
-    caption: Guide de visite
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-8f1dc79094e7.original.jpg
+    cover: false
     layout: half
+    caption: Guide de visite
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Conception des guides de visite consacrés au réaccrochage de la collection d'art moderne et aux expositions temporaires, harmonisation graphique avec la nouvelle signalétique.
-2018
