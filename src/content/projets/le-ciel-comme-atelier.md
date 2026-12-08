@@ -8,17 +8,17 @@ designers:
   - nh
 credits: 'Format : 23 x 27,5 cm, 224 pages, broché'
 media:
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-5bfe310284e6.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-c2609707f46a.original.jpg
     cover: true
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-c4a0aeabe63d.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-0924d6afea3b.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-ad68845eea65.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-625aa91586b4.original.jpg
     cover: false
     layout: half
     width: 2560
@@ -28,42 +28,42 @@ media:
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cat_klein_noir4.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-43cc9d6f4753.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-6f2f9a7db526.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-887078866dd8.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-188ef9ebe1dc.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-61cc20bcf11c.original.jpg
     cover: false
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-26f7b7ff8479.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-822261ac0c90.original.jpg
     cover: false
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-fc89a58b5021.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-01726cbbdbf2.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-aef8020bea45.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-36a0c8a195db.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e7df02598f8a.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-6e76b56c45c5.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-ae471f1ad533.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-96382d4eb3eb.original.jpg
     cover: false
     layout: half
     width: 2560
