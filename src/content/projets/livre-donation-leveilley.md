@@ -39,4 +39,3 @@ draft: false
 ---
 
 Catalogue de la donation Léveilley aux musées d'Angers, réalisé en collaboration avec Aïcha Sangaré
-Juillet 2024
