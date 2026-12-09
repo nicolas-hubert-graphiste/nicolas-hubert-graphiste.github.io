@@ -8,37 +8,37 @@ designers:
   - nh
 credits: 'Format : 20 x 23 cm, broché, 80 pages'
 media:
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-00deac0c60fd.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-7a3068d17ad8.original.jpg
     cover: true
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-40336e6ade45.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-2c851e03cf15.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-fc9d017b3bf4.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-a7d2b3a63876.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-4a7cf49f2b2b.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-04b7c720f0da.original.jpg
     cover: false
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1dad5510b24e.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1ebff1c33f10.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-70c8a6083d39.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-cb3f771409ce.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-10d4d10af66d.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-bebbda293c29.original.jpg
     cover: false
     layout: full
     width: 2560
