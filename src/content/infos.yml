@@ -1,26 +1,28 @@
 studio: |-
-  Nous sommes un atelier de direction artistique et de création graphique basé à Paris, créé en 2000. Notre pratique s’exerce dans des projets liés à la culture (musées, expositions, théâtres), au design et à l’édition. 
+  Nous sommes un atelier de création graphique composé de designers aux profils et expertises complémentaires. Notre équipe s’enrichit ponctuellement d’un solide réseau de partenaires aux compétences spécifiques (editing, création sonore, animation video, suivi de fabrication et impression…). 
 
-  Dans ce cadre, nous élaborons des identités visuelles d’expositions, nous concevons des mises en page de beaux livres et nous mettons en forme des campagnes de communication pour de nombreuses institutions culturelles en France et à l’étranger, avec une attention particulière portée à la typographie et aux outils de fabrication.
+  Notre pratique s’exerce dans des domaines divers – la culture, le design et l’édition, et dans des projets variés : identités visuelles, beaux livres, catalogues, signalétiques. 
+
+  Des institutions publiques (musées, théâtres) et entreprises aux associations ou projets individuels, nous accompagnons nos clients et commanditaires avec une attention particulière et une confiance renouvelée, de la conception au suivi de production.
 team:
   heading: 'Équipe :'
   heading_en: 'Team:'
   names: |-
-    Nicolas Hubert (associé) : designer
-    Amélina Bouchez (associée) : designer
-    Francesca Guagliardo : designer,
-    type designer
-    Aïcha Sangaré : designer
+    Nicolas Hubert : designer graphique
+    Amélina Bouchez : designer graphique
+    Francesca Guagliardo : designer graphique,
+    création typographique
+    Aïcha Sangaré : designer graphique
 collaborations:
   - heading: 'Designers :'
     heading_en: 'Designers:'
-    names: François-Xavier Delarue, Anne Duranton, Fabienne Gabaude, Isabelle Martija-Ochoa, Virginie Poilièvre, Axelle Hajduk, Arthur Calame, Dae Huen Lee
+    names: Anne Duranton, Arthur Calame, Axelle Hajduk, Dae Huen Lee, Fabienne Gabaude, François-Xavier Delarue, Isabelle Martija-Ochoa, Virginie Poilièvre
   - heading: 'Scénographes, architectes :'
     heading_en: 'Scenographers, architects:'
-    names: Studio Vaste, Gilles Belley, Tovo+Jamil, Perrine Villemur, Christian Marti, Antoine Fontaine, Scénografia, Jean-Julien Simonot
+    names: Antoine Fontaine, Christian Marti, Gilles Belley, Jean-Julien Simonot, Perrine Villemur, Scénografia, Studio Vaste, Tovo+Jamil
   - heading: 'Interactif, vidéo, webdesigners :'
     heading_en: 'Interactive, video, web designers:'
-    names: Anne Amiand, Chris Masters, Buzzing Light, Sabine Morandini
+    names: Anne Amiand, Buzzing Light, Chris Masters, Clara Saunier, Sabine Morandini
   - heading: 'Photographes :'
     heading_en: 'Photographers:'
     names: Patrick Burban, Philippe Castaño
