@@ -3,43 +3,45 @@ title: Signalétique parcours Mondes arctiques
 client: musees-de-boulogne-sur-mer
 categories:
   - signaletique
-year: 2025
+year: '2025'
 designers:
   - nh
   - ab
+credits: Création d'une typographie exclusive par Francesca Guagliardo
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique1b.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-f72b251cb6d7.original.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Nouvel accrochage
-    layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique2b.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Typographie exclusive réalisée avec Francesca Guagliardo
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e88de9d1383d.original.jpg
+    cover: false
     layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Carte et texte de section
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Textes de sections
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Textes intermédiaires
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/signal_arctique5.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Biographie, cartel développé
-    layout: half
+order: 0
+draft: false
 ---
 
-Conception et réalisation de la signalétique permanente du nouveau parcours “Mondes arctiques” du musée.
-Juillet 2025
+Conception et réalisation de la signalétique permanente du nouveau parcours “Mondes arctiques” du musée
