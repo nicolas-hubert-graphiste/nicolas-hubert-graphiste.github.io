@@ -3,32 +3,36 @@ title: 40 ans de l'artothèque
 client: musees-d-angers
 categories:
   - identite
-year: 2024
+year: '2024'
 designers:
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/40ans_arto1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: Visuel de la manifestation
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/40ans_arto4.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Visuel, déclinaison
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/40ans_arto3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Goodies
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/40ans_arto5.xlarge.jpg
+    caption: Goodies
     width: 2560
     height: 1707
-    caption: Signalétique
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/40ans_arto5.xlarge.jpg
+    cover: false
     layout: full
+    caption: Signalétique
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Communication et signalétique pour les 40 ans de l'artothèque d'Angers
-mai 2024
