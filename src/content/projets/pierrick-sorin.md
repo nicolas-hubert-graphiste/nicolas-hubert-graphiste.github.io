@@ -3,32 +3,32 @@ title: Pierrick Sorin
 client: musee-d-arts-de-nantes
 categories:
   - identite
-year: 2024
+year: '2024'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Sorin1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    caption: Page d'accueil du site internet
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Sorin3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Affiche
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Sorin2.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Bâche signalétique sur la façade du musée
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Sorin4.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Dépliants
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Sorin4.xlarge.jpg
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Identité graphique et communication de l'exposition
-Avril 2024
