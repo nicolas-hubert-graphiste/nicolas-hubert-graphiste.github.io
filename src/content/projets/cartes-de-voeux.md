@@ -101,5 +101,4 @@ order: 0
 draft: false
 ---
 
-Cartes de vœux pour l'agence de communication
-depuis 2005
+Réalisation depuis 2005 des cartes de vœux de l'agence de communication
