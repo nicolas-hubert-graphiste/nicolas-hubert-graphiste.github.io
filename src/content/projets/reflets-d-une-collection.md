@@ -3,50 +3,59 @@ title: Reflets d'une collection
 client: musee-des-impressionnismes-giverny
 categories:
   - edition
-year: 2020
+year: '2020'
 designers:
   - nh
+credits: 'Format : 17 x 23,5 cm, 128 pages, broché'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll5.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll6.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll7.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll8.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll9.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll10.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
-credits: "Format : 17 x 23,5 cm, 128 pages, broché"
+order: 0
+draft: false
 ---
 
 Catalogue d'exposition.
 Direction d'ouvrage : Cyrille Sciama
-Juillet 2020
