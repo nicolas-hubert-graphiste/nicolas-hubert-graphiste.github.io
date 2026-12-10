@@ -3,40 +3,46 @@ title: Communication pour les musées d'Angers
 client: musees-d-angers
 categories:
   - identite
-year: 2024
+year: '2024'
 designers:
   - nh
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bache_museum.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: |-
       Signalétique
       Photo Alizée Marie
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson1.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: Identité graphique de l'exposition “Aubusson nouvelle génération”
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_vegetal6.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: "Identité graphique de l'exposition “Inspiration végétale” au musée Pincé : signalétique extérieure"
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_spectacle1.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: "Identité graphique de l'exposition “Spectacle” au musée Pincé : signalétique extérieure"
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bache_mer2.xlarge.jpg
+    caption: "Identité graphique de l'exposition “Spectacle” au musée Pincé : signalétique extérieure"
     width: 2560
     height: 1707
-    caption: "Identité graphique de l'exposition “La Mer” au musée Pincé : signalétique extérieure"
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bache_mer2.xlarge.jpg
+    cover: false
     layout: half
+    caption: "Identité graphique de l'exposition “La Mer” au musée Pincé : signalétique extérieure"
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Conception de l'identité globale des documents de communication des musées
-depuis 2019
+Depuis 2019
