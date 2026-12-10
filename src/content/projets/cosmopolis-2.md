@@ -1,34 +1,34 @@
 ---
-title: "Cosmopolis #2"
+title: 'Cosmopolis #2'
 client: centre-pompidou
 categories:
   - signaletique
-year: 2019
+year: '2019'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    caption: Peinture au pochoir du titre par l'atelier Œil de lynx
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Peinture au pochoir du titre par l'atelier Œil de lynx
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis3.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Titre de l'exposition
+    cover: false
     layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis4.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Programmation
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis4.xlarge.jpg
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Identité graphique et signalétique de l'exposition, avec Virginie Poilièvre
-Octobre à décembre 2019
