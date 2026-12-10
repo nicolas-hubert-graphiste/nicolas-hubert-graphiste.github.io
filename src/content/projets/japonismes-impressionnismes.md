@@ -4,44 +4,48 @@ client: musee-des-impressionnismes-giverny
 categories:
   - signaletique
   - identite
-year: 2018
+year: '2018'
 designers:
   - nh
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo1.xlarge.jpg
-    cover: true
-    width: 2560
-    height: 1707
-    caption: Visuel de l'exposition
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo7.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Affiche 4x3 m
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo7.xlarge.jpg
+    cover: false
     layout: half
+    caption: Affiche 4x3 m
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Japonismes_web.original.mp4
+    cover: false
     poster: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/ecran_japo_poster.original.jpg
+    layout: full
     width: 540
     height: 960
-    caption: Affiche animée pour le métro (avec Chris Masters)
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo8.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    caption: Carton d'invitation, format A5, 3 volets
-    layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo_home2.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-7abc9aa5b872.original.jpg
+    cover: true
+    layout: half
     width: 2560
     height: 1600
-    caption: Signalétique, mur de titre
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1ce4bb37510d.original.jpg
+    cover: false
     layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo3.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    caption: Signalétique de la galerie des petits
-    layout: half
+order: 0
+draft: false
 ---
 
 Identité graphique de l'exposition “Japonismes/Impressionnismes” et de l'accrochage “Hiramatsu à Giverny”
-Mars à juillet 2018
