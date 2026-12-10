@@ -36,14 +36,14 @@ media:
     layout: half
     width: 2560
     height: 1600
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1ce4bb37510d.original.jpg
-    cover: false
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/japo3.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-5a7d81777c7c.original.jpg
+    cover: false
+    layout: full
 order: 0
 draft: false
 ---
