@@ -6,7 +6,9 @@ categories:
 year: '2021'
 designers:
   - nh
-credits: 'Format : 23 x 28 cm, broché, 152 pages'
+credits: |-
+  Direction d'ouvrage : Anne Montfort-Tanguy
+  Format : 23 x 28 cm, broché, 152 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-02bd8f4d87ba.original.jpg
     cover: true
@@ -47,4 +49,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition Saul Steinberg, sous la direction d'Anne Montfort-Tanguy
+Catalogue de l'exposition Saul Steinberg
