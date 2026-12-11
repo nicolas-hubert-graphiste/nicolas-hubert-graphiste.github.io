@@ -6,6 +6,9 @@ categories:
 year: '2023'
 designers:
   - nh
+credits: |-
+  Commissariat : Valérie Bajou
+  Scénographie : Antoine Fontaine, Roland Fontaine et Perrine Villemur
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Vernet1.xlarge.jpg
     cover: true
@@ -59,6 +62,4 @@ order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Horace Vernet”.
-Commissariat : Valérie Bajou
-Scénographie : Antoine Fontaine, Roland Fontaine et Perrine Villemur
+Signalétique de l'exposition “Horace Vernet”
