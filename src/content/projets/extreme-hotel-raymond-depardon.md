@@ -7,6 +7,7 @@ year: '2025'
 designers:
   - nh
 credits: |-
+  Commissariat : Marie Perennès et Simon Depardon
   Scénographie : Perrine Villemur
   Fabrication et pose : L'Atelier
   Photos : Aloïs Aurelle, Perrine Villemur
@@ -71,5 +72,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition qui présente 150 photos couleur de Raymond Depardon, des années 1960 à nos jours.
-Commissariat : Marie Perennès et Simon Depardon
+Identité graphique et signalétique de l'exposition qui présente 150 photos couleur de Raymond Depardon, des années 1960 à nos jours
