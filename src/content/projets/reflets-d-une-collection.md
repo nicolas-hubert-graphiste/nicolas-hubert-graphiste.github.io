@@ -6,7 +6,9 @@ categories:
 year: '2020'
 designers:
   - nh
-credits: 'Format : 17 x 23,5 cm, 128 pages, broché'
+credits: |-
+  Direction d'ouvrage : Cyrille Sciama
+  Format : 17 x 23,5 cm, 128 pages, broché
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/reflets_coll1.xlarge.jpg
     cover: true
@@ -57,5 +59,4 @@ order: 0
 draft: false
 ---
 
-Catalogue d'exposition.
-Direction d'ouvrage : Cyrille Sciama
+Catalogue d'exposition
