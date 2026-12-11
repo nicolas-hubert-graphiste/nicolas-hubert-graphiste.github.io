@@ -7,7 +7,9 @@ year: '2024'
 designers:
   - nh
   - ab
-credits: 'Format : 20 x 24 cm, broché avec rabats, 164 pages'
+credits: |-
+  Format : 20 x 24 cm, broché avec rabats, 164 pages
+  En collaboration avec Aïcha Sangaré
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-2ec7239822e4.original.jpg
     cover: true
@@ -38,4 +40,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de la donation Léveilley aux musées d'Angers, réalisé en collaboration avec Aïcha Sangaré
+Catalogue de la donation Léveilley aux musées d'Angers
