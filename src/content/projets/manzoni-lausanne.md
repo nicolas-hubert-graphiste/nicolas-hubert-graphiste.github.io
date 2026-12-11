@@ -6,7 +6,9 @@ categories:
 year: '2016'
 designers:
   - nh
-credits: 'Format : 24 x 28 cm, relié, 200 pages'
+credits: |-
+  Direction d'ouvrage : Choghakate Kazarian, Camille Lévêque-Claudet
+  Format : 24 x 28 cm, relié, 200 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-0b31901de712.original.jpg
     cover: true
