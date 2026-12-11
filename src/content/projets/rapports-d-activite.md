@@ -10,17 +10,17 @@ designers:
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_1.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_2.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_3.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_5.xlarge.jpg
@@ -35,7 +35,7 @@ media:
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_7.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-a2970719e7ca.original.jpg
