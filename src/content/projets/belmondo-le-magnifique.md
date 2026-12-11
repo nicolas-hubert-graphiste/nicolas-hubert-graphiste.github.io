@@ -7,7 +7,7 @@ year: '2026'
 designers:
   - nh
 credits: |-
-  Sous la direction de Clémentine Deroudille
+  Direction d'ouvrage : Clémentine Deroudille
   Format : 19,5 x 25 cm, relié, 272 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bebel1.xlarge.jpg
