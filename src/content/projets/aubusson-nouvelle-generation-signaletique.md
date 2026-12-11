@@ -3,7 +3,6 @@ title: Aubusson nouvelle génération, signalétique
 client: musees-d-angers
 categories:
   - signaletique
-  - identite
 year: '2024'
 designers:
   - ab
