@@ -3,37 +3,43 @@ title: Design d'aujourd'hui
 client: dunod
 categories:
   - edition
-year: 2018
+year: '2018'
 designers:
   - ab
+credits: 'Format : 16,5 x 23,5 cm, broché, 260 pages'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_5.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_8.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui18_9.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
-credits: "Format : 16,5 x 23,5 cm, broché, 260 pages"
+order: 0
+draft: false
 ---
 
 Catalogue de l'Observeur du design 2018
-2018
