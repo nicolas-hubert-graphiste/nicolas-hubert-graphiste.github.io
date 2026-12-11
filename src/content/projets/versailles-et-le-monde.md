@@ -8,17 +8,17 @@ designers:
   - nh
 credits: 'Format : 22 x 27,5 cm, relié, 224 pages'
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/versailles_monde_gris5.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e945926a4dc8.original.jpg
     cover: false
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/versailles_monde_gris6.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-cb00a66c3c16.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/versailles_monde_gris2.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-c378360ffc74.original.jpg
     cover: false
     layout: half
     width: 2560
@@ -28,12 +28,12 @@ media:
     layout: full
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/versailles_monde_gris4.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-8d88d8d17a18.original.jpg
     cover: false
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/versailles_monde_gris7.xlarge.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-bb07b641fe96.original.jpg
     cover: false
     layout: half
     width: 2560
