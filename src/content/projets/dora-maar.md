@@ -32,4 +32,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition “Dora Maar”
+Catalogue de la première rétrospective en France de l'artiste
