@@ -9,10 +9,9 @@ designers:
   - ab
 credits: 'Commissariat : Luce Pintore'
 media:
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson1.xlarge.jpg
-    cover: false
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson4.xlarge.jpg
+    cover: true
     layout: full
-    caption: Affiche de l'exposition
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson2.xlarge.jpg
@@ -25,14 +24,9 @@ media:
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson4.xlarge.jpg
-    cover: true
-    layout: full
-    width: 2560
-    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson5.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     width: 2560
     height: 1707
 order: 0
