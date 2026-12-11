@@ -1,18 +1,17 @@
 ---
-title: Monet / Rothko
+title: Monet / Rothko, communication
 client: musee-des-impressionnismes-giverny
 categories:
-  - signaletique
   - identite
 year: '2022'
 designers:
   - nh
 credits: |-
-  Commissariat Cyrille Sciama
+  Commissariat : Cyrille Sciama
   Teaser de l'exposition : Sabine Morandini
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/comm_Monet-Rothko2.xlarge.jpg
-    cover: false
+    cover: true
     layout: full
     width: 2560
     height: 1707
@@ -25,41 +24,6 @@ media:
     cover: false
     poster: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/poster_video_Monet-Rothko.original.jpg
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo6.xlarge.jpg
-    cover: true
-    layout: full
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo8.xlarge.jpg
-    cover: false
-    layout: half
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo9.xlarge.jpg
-    cover: false
-    layout: half
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo10.xlarge.jpg
-    cover: false
-    layout: full
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo11.xlarge.jpg
-    cover: false
-    layout: half
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo12.xlarge.jpg
-    cover: false
-    layout: half
-    width: 2560
-    height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Monet-Rothko_expo13.xlarge.jpg
-    cover: false
-    layout: full
-    width: 2560
-    height: 1707
 order: 0
 draft: false
 ---
