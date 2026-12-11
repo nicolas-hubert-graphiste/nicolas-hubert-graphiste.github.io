@@ -6,7 +6,9 @@ categories:
 year: '2020'
 designers:
   - nh
-credits: 'Format : 23 x 27,5 cm, 224 pages, broché'
+credits: |-
+  Direction d'ouvrage : Emma Lavigne
+  Format : 23 x 27,5 cm, 224 pages, broché
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-c2609707f46a.original.jpg
     cover: true
@@ -73,4 +75,3 @@ draft: false
 ---
 
 Catalogue de l'exposition “Le Ciel comme atelier. Yves Klein et ses contemporains”
-Sous la direction d'Emma Lavigne
