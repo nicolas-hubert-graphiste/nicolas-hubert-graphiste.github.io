@@ -6,7 +6,9 @@ categories:
 year: '2018'
 designers:
   - nh
-credits: 'Format : 24 x 28 cm, broché, 160 pages'
+credits: |-
+  Direction d'ouvrage : Marianne Mathieu
+  Format : 24 x 28 cm, broché, 160 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/monet_bordeaux2.xlarge.jpg
     cover: false
@@ -32,5 +34,4 @@ order: 0
 draft: false
 ---
 
-Ouvrage publié à l'occasion de l'exposition d'ouverture du Musée Mer Marine de Bordeaux.
-Direction d'ouvrage : Marianne Mathieu
+Ouvrage publié à l'occasion de l'exposition d'ouverture du Musée Mer Marine de Bordeaux
