@@ -6,7 +6,9 @@ categories:
 year: '2019'
 designers:
   - nh
-credits: Format 19 x 24,5 cm, broché, 192 pages
+credits: |-
+  Direction d'ouvrage : Clémentine Deroudille
+  Format 19 x 24,5 cm, broché, 192 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1cd1c8d043ae.original.jpg
     cover: true
