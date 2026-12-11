@@ -33,4 +33,3 @@ draft: false
 ---
 
 Signalétique de l'exposition “Le génie et la majesté. Louis XIV par Le Bernin”
-Juin 2025
