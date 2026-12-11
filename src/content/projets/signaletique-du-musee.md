@@ -6,6 +6,11 @@ categories:
 year: '2019'
 designers:
   - nh
+credits: |-
+  En collaboration avec Pauline Sarrus.
+  Commissariat : Clémentine Deroudille
+  Scénographie : Christian Marti, Perrine Villemur
+  Fabrication et pose : Œil de Lynx
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/musee_defunes3.xlarge.jpg
     cover: true
@@ -42,6 +47,4 @@ order: 0
 draft: false
 ---
 
-Conception de la signalétique permanente du nouveau musée Louis de Funès à Saint-Raphaël, en collaboration avec Pauline Sarrus.
-Commissariat : Clémentine Deroudille
-Scénographie : Christian Marti, Perrine Villemur
+Conception de la signalétique permanente du nouveau musée Louis de Funès à Saint-Raphaël
