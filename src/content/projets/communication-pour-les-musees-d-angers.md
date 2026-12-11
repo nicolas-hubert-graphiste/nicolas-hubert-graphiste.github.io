@@ -18,7 +18,7 @@ media:
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/Aubusson1.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     caption: Identité graphique de l'exposition “Aubusson nouvelle génération”
     width: 2560
     height: 1707
@@ -30,13 +30,13 @@ media:
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_spectacle1.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     caption: "Identité graphique de l'exposition “Spectacle” au musée Pincé : signalétique extérieure"
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bache_mer2.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     caption: "Identité graphique de l'exposition “La Mer” au musée Pincé : signalétique extérieure"
     width: 2560
     height: 1707
