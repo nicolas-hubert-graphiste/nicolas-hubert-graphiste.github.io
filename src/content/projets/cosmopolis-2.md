@@ -6,6 +6,9 @@ categories:
 year: '2019'
 designers:
   - nh
+credits: |-
+  En collaboration avec Virginie Poilièvre
+  Fabrication et pose : Œil de Lynx
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cosmopolis1.xlarge.jpg
     cover: true
@@ -31,4 +34,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition, avec Virginie Poilièvre
+Identité graphique et signalétique de l'exposition
