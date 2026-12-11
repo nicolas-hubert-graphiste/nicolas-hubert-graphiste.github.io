@@ -6,7 +6,9 @@ categories:
 year: '2026'
 designers:
   - nh
-credits: 'Format : 23 x 28 cm, broché, 224 pages'
+credits: |-
+  Sous la direction de Camille Lévêque-Claudet et Camille de Alencastro
+  Format : 23 x 28 cm, broché, 224 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/cat_peinture_MCBAL1.xlarge.jpg
     cover: true
@@ -42,4 +44,4 @@ order: 0
 draft: false
 ---
 
-Catalogue raisonné des peintures et pastels français du musée, sous la direction de Camille Lévêque-Claudet et Camille de Alencastro
+Catalogue raisonné des peintures et pastels français du musée
