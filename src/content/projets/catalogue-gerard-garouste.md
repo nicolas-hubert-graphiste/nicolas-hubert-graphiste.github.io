@@ -6,7 +6,9 @@ categories:
 year: '2022'
 designers:
   - nh
-credits: 'Format : 22 x 28 cm, broché, 304 pages'
+credits: |-
+  Format : 22 x 28 cm, broché, 304 pages
+  Direction d'ouvrage : Sophie Duplaix
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal1.xlarge.jpg
     cover: true
@@ -67,4 +69,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de la rétrospective Gérard Garouste, sous la direction de Sophie Duplaix
+Catalogue de la rétrospective Gérard Garouste
