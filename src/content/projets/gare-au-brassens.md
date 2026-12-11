@@ -4,34 +4,32 @@ client: ville-de-montpellier
 categories:
   - signaletique
   - identite
-year: 2021
+year: '2021'
 designers:
   - nh
+credits: |-
+  Commissariat : Clémentine Deroudille
+  Scénographie : Perrine Villemur
+  Réalisation : Œil de Lynx
+  Photos © Agence Off
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/GARE-AU-BRASSENS1.xlarge.jpg
     cover: true
-    width: 2561
-    height: 1707
-    caption: Visuel de l'exposition, photo de Robert Doisneau
     layout: full
+    width: 2561
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/GARE-AU-BRASSENS2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2561
     height: 1707
-    caption: |-
-      Façade de l'espace Dominique Bagouet
-      © Agence Off
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/GARE-AU-BRASSENS4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2561
     height: 1707
-    caption: |-
-      Signalétique de l'exposition
-      © Agence Off
-    layout: half
+order: 0
+draft: false
 ---
 
-Identité visuelle et graphisme de l'exposition.
-Commissariat : Clémentine Deroudille
-Scénographie : Perrine Villemur
-Réalisation : Œil de Lynx
-Octobre 2021 à janvier 2022
+Identité visuelle et graphisme de l'exposition
