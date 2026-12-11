@@ -38,4 +38,4 @@ order: 0
 draft: false
 ---
 
-Album d'une exposition d'œuvres contemporaines des collections de la Cité internationale de la tapisserie.
+Album d'une exposition d'œuvres contemporaines des collections de la Cité internationale de la tapisserie
