@@ -6,6 +6,9 @@ categories:
 year: '2023'
 designers:
   - nh
+credits: |-
+  Commissariat : Héloïse Conesa
+  Scénographie : Scénografia
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-dcbb88dcf51f.original.jpg
     cover: true
@@ -49,6 +52,4 @@ order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Épreuves de la matière. La photographie contemporaine et ses métamorphoses”. 
-Commissariat : Héloïse Conesa
-Scénographie : Scénografia
+Signalétique de l'exposition “Épreuves de la matière. La photographie contemporaine et ses métamorphoses”
