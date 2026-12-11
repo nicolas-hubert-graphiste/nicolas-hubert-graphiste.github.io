@@ -3,37 +3,37 @@ title: Au fil du siècle
 client: mobilier-national
 categories:
   - signaletique
-year: 2018
+year: '2018'
 designers:
   - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
-    caption: Titre de l'exposition
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle2.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Signalétique
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle2.xlarge.jpg
+    cover: false
     layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle3.xlarge.jpg
+    cover: false
+    layout: half
     width: 1144
     height: 1707
-    caption: Signalétique
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle4.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Livret jeux, 21 x 15 cm, 16 pages
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle5.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Livret jeux, 21 x 15 cm, 16 pages
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/fil_siecle5.xlarge.jpg
+    cover: false
     layout: half
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
 Identité graphique et signalétique de l'exposition à la Galerie des Gobelins
-Avril à septembre 2018
