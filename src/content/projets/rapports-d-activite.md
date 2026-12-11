@@ -65,12 +65,12 @@ media:
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/AD_18_1.xlarge.jpg
     cover: false
-    layout: half
+    layout: full
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/AD_18_4.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/AD_18_5.xlarge.jpg
@@ -95,7 +95,7 @@ media:
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/AD_17_4.xlarge.jpg
     cover: false
-    layout: full
+    layout: half
     width: 2560
     height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/AD_17_9.xlarge.jpg
