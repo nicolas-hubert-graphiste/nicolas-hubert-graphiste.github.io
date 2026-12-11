@@ -4,27 +4,28 @@ client: musees-d-angers
 categories:
   - signaletique
   - identite
-year: 2021
+year: '2021'
 designers:
   - ab
+credits: 'Commissariat : Fabrice Rubiella'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_spectacle1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
-    caption: Visuel de l'exposition
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_spectacle3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Textes de salles imprimés sur kakémonos superposés
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/expo_spectacle4.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Textes de salles imprimés sur kakémonos superposés
-    layout: half
+order: 0
+draft: false
 ---
 
-Identité graphique, signalétique et scénographie de l'exposition, musée Pincé. Commissariat : Fabrice Rubiella
-Juin 2021 - janvier 2022
+Identité graphique, signalétique et scénographie de l'exposition, musée Pincé
