@@ -6,7 +6,9 @@ categories:
 year: '2016'
 designers:
   - nh
-credits: 'Format : 23 x 28 cm, broché, 240 pages'
+credits: |-
+  Direction d’ouvrage : Zahia Rahmani et Jean-Luc Sarazin
+  Format : 23 x 28 cm, broché, 240 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/algeria_gris1.xlarge.jpg
     cover: false
@@ -27,5 +29,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l’exposition du Mucem “Made in Algeria. Généalogie d’un territoire”.
-Direction d’ouvrage : Zahia Rahmani et Jean-Luc Sarazin
+Catalogue de l’exposition du Mucem “Made in Algeria. Généalogie d’un territoire”
