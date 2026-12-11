@@ -7,6 +7,10 @@ year: '2020'
 designers:
   - nh
   - ab
+credits: |-
+  En collaboration avec Virginie Poilièvre
+  Commissariat : Sophie Duplaix
+  Fabrication et pose : Œil de Lynx
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/christo2.xlarge.jpg
     cover: false
@@ -47,4 +51,4 @@ order: 0
 draft: false
 ---
 
-Conception graphique de la signalétique, avec Virginie Poilièvre
+Conception graphique de la signalétique
