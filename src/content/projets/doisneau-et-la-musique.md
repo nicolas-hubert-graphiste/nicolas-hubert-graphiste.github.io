@@ -3,59 +3,61 @@ title: Doisneau et la musique
 client: philharmonie
 categories:
   - signaletique
-year: 2018
+year: '2018'
 designers:
   - nh
+credits: |-
+  Commissariat : Clémentine Deroudille
+  Scénographie : Stephan Zimmerli
+  Fabrication et pose : Œil de Lynx
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    caption: Mur de titre
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Pose de la signalétique (sérigraphie par Œil de lynx)
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Signalétique (détails)
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo4.xlarge.jpg
+    cover: false
+    layout: full
     width: 2560
     height: 1707
-    caption: Signalétique
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo5.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Signalétique
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo6.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Signalétique
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo7.xlarge.jpg
-    width: 2560
-    height: 1707
-    caption: Signalétique
+    cover: false
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo8.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Signalétique
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/doisneau_expo9.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    caption: Signalétique
-    layout: half
+order: 0
+draft: false
 ---
 
-Identité graphique, signalétique et catalogue de l'exposition. 
-Commissariat Clémentine Deroudille
-Scénographie Stephan Zimmerli
-Décembre 2018 - Avril 2019
+Identité graphique, signalétique et catalogue de l'exposition
