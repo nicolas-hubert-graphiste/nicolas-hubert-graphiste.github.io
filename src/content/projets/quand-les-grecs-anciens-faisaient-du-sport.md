@@ -33,4 +33,3 @@ draft: false
 ---
 
 Ouvrage publié à l'occasion de l'exposition Olympisme au Musée du Louvre
-Juin 2024
