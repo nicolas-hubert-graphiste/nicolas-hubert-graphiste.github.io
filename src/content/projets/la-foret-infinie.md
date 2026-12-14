@@ -38,7 +38,7 @@ media:
     layout: half
     width: 2560
     height: 1707
-order: 2
+order: 0
 draft: false
 ---
 
