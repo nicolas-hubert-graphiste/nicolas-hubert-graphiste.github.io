@@ -203,13 +203,14 @@ collections:
         buttons: [bold, italic, link]
         editor_components: []
         modes: [rich_text, raw]
-      - {
-          name: order,
-          label: Ordre manuel (dans la même année),
-          widget: number,
-          value_type: int,
-          default: 0,
-        }
+      # 0 = no number. See sortProjects() in src/lib/projects.ts.
+      - name: order
+        label: Position en tête du sommaire
+        widget: number
+        value_type: int
+        default: 0
+        min: 0
+        hint: "0 : classement automatique, du plus récent au plus ancien, puis par titre. 1, 2, 3… : le projet passe en tête du sommaire, dans cet ordre, quelle que soit son année. Le numéro vaut pour toutes les catégories du projet."
       - {
           name: draft,
           label: Brouillon (non publié),

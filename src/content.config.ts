@@ -55,6 +55,10 @@ const projets = defineCollection({
     credits: optionalText,
     credits_en: optionalText,
     body_en: optionalText,
+    /**
+     * Above 0: the project's place at the top of its section indexes, ahead
+     * of the year order. 0: no number. See sortProjects() in lib/projects.ts.
+     */
     order: orderInt,
     draft: z.boolean().default(false),
   }),
