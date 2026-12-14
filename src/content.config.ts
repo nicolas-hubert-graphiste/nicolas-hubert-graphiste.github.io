@@ -42,7 +42,13 @@ const projets = defineCollection({
     categories: z.array(z.enum(CATEGORIES)).min(1),
     // Edited as text in the CMS (see config.yml); stored or coerced to a number.
     year: optionalInt,
-    designers: z.array(z.enum(["nh", "ab"])).default(["nh", "ab"]),
+    /**
+     * Ids of `graphistes` entries, shown under Client / Année. Plain strings
+     * rather than references, so an id left without an entry only drops that
+     * name instead of failing the build. (The CMS removes the id from every
+     * project itself when a graphiste is deleted there.)
+     */
+    designers: z.preprocess(unset, z.array(z.string()).default([])),
     media: z.array(mediaItem).default([]),
     related: z.array(reference("projets")).default([]),
     /** Lines shown under Client / Année, e.g. "Format : 21 x 30 cm, relié". */
@@ -62,6 +68,16 @@ const clients = defineCollection({
     full: z.string(),
     full_en: optionalText,
     order: orderInt,
+  }),
+});
+
+/** The people a project can credit as "Graphistes"; the file name is the id. */
+const graphistes = defineCollection({
+  loader: glob({ pattern: "*.yml", base: "./src/content/graphistes" }),
+  schema: z.object({
+    name: z.string(),
+    /** Position in the line, 1 first; entries without one come last. */
+    order: optionalInt,
   }),
 });
 
@@ -129,4 +145,11 @@ const contact = defineCollection({
   }),
 });
 
-export const collections = { projets, clients, home, infos, contact };
+export const collections = {
+  projets,
+  clients,
+  graphistes,
+  home,
+  infos,
+  contact,
+};

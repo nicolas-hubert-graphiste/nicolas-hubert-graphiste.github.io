@@ -148,16 +148,21 @@ collections:
         pattern: ['^\d{4}$', "Année sur 4 chiffres, ex. 2025"]
       - name: designers
         label: Graphistes
-        widget: select
+        widget: relation
+        collection: graphistes
         multiple: true
+        required: false
         default: [nh, ab]
-        options:
-          - { label: Nicolas Hubert, value: nh }
-          - { label: Amélina Bouchez, value: ab }
+        value_field: "{{slug}}"
+        display_fields: ["{{name}}"]
+        search_fields: [name]
+        # Same order as on the project page: `order`, then name.
+        sort_by: { field: order }
+        hint: "Affichés automatiquement sous « Client » et « Année » (« Graphistes : … »). Si rien n’est coché, la ligne n’apparaît pas. Pour ajouter un nom à la liste : rubrique « Graphistes »."
       - name: body
         label: Texte
         widget: markdown
-        hint: "Description, puis la ligne des dates. « Client » et « Année » sont ajoutés automatiquement."
+        hint: "Description, puis la ligne des dates. « Client », « Année » et « Graphistes » sont ajoutés automatiquement."
         buttons: [bold, italic, link]
         editor_components: []
         modes: [rich_text, raw]
@@ -246,6 +251,31 @@ collections:
           value_type: int,
           default: 0,
         }
+
+  # The names offered in a project's « Graphistes » field. The four first
+  # entries keep the short ids already stored in the projects (nh, ab, fg, as).
+  - name: graphistes
+    label: Graphistes
+    label_singular: Graphiste
+    folder: src/content/graphistes
+    extension: yml
+    format: yaml
+    create: true
+    slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}}"
+    sortable_fields:
+      fields: [order, name]
+      default: { field: order, direction: ascending }
+    fields:
+      - { name: name, label: Nom, widget: string }
+      - name: order
+        label: Ordre
+        widget: number
+        value_type: int
+        min: 1
+        required: false
+        hint: "Position dans la ligne « Graphistes » d’un projet : 1 en premier. Sans numéro, le nom vient après les autres."
 
   - name: pages
     label: Pages

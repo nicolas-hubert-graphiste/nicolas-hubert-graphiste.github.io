@@ -4,10 +4,24 @@ import type { Locale } from "@/i18n/ui";
 import { CATEGORIES, type Category } from "@/lib/categories";
 export { CATEGORIES, type Category };
 
-export const DESIGNERS = {
-  nh: "Nicolas Hubert",
-  ab: "Amélina Bouchez",
-} as const;
+/**
+ * A project's designers by name, from the `graphistes` collection: sorted by
+ * their `order` (those without one last), then by name. Ids with no matching
+ * entry are skipped.
+ */
+export async function getDesignerNames(projet: Projet): Promise<string[]> {
+  const entries = await Promise.all(
+    [...new Set(projet.data.designers)].map((id) => getEntry("graphistes", id))
+  );
+  return entries
+    .filter((entry) => entry !== undefined)
+    .sort(
+      (a, b) =>
+        (a.data.order ?? Infinity) - (b.data.order ?? Infinity) ||
+        a.data.name.localeCompare(b.data.name, "fr")
+    )
+    .map((entry) => entry.data.name);
+}
 
 export type Projet = CollectionEntry<"projets">;
 export type Client = CollectionEntry<"clients">;
