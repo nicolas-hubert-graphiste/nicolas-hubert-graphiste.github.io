@@ -26,7 +26,7 @@ edit content without the GitHub login (Chrome/Edge).
 
 ## Where things live
 
-- `src/content/projets/*.md` — one file per project (frontmatter + French text). `src/content/clients/*.yml`, `home.yml`, `infos.yml`, `contact.yml` (the last two make up the single "Infos, contact" page).
+- `src/content/projets/*.md` — one file per project (frontmatter + French text). `src/content/clients/*.yml`, `src/content/graphistes/*.yml` (the names a project can credit), `home.yml`, `infos.yml`, `contact.yml` (the last two make up the single "Infos, contact" page).
 - `src/content.config.ts` — schemas. `public/admin/config.yml` — the CMS form definitions. **Keep the two in sync.**
 - `src/views/*.astro` — page templates shared by the FR and EN routes in `src/pages/`.
 - `src/lib/categories.ts` — the four project categories (nav, routes, schema). Each has its own index at `/projets/<category>/`; there is no general projects index.

@@ -5,22 +5,22 @@ import { CATEGORIES, type Category } from "@/lib/categories";
 export { CATEGORIES, type Category };
 
 /**
- * Names for the `designers` field, in the order they are listed on a project
- * page. Keep in sync with the schema and public/admin/config.yml.
+ * A project's designers by name, from the `graphistes` collection: sorted by
+ * their `order` (those without one last), then by name. Ids with no matching
+ * entry are skipped.
  */
-export const DESIGNERS = {
-  nh: "Nicolas Hubert",
-  ab: "Amélina Bouchez",
-  fg: "Francesca Guagliardo",
-  as: "Aïcha Sangaré",
-} as const;
-export type Designer = keyof typeof DESIGNERS;
-
-/** A project's designers by name, in the fixed order above. */
-export function designerNames(projet: Projet): string[] {
-  return (Object.keys(DESIGNERS) as Designer[])
-    .filter((id) => projet.data.designers.includes(id))
-    .map((id) => DESIGNERS[id]);
+export async function getDesignerNames(projet: Projet): Promise<string[]> {
+  const entries = await Promise.all(
+    [...new Set(projet.data.designers)].map((id) => getEntry("graphistes", id))
+  );
+  return entries
+    .filter((entry) => entry !== undefined)
+    .sort(
+      (a, b) =>
+        (a.data.order ?? Infinity) - (b.data.order ?? Infinity) ||
+        a.data.name.localeCompare(b.data.name, "fr")
+    )
+    .map((entry) => entry.data.name);
 }
 
 export type Projet = CollectionEntry<"projets">;
