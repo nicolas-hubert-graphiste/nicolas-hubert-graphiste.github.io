@@ -42,7 +42,11 @@ const projets = defineCollection({
     categories: z.array(z.enum(CATEGORIES)).min(1),
     // Edited as text in the CMS (see config.yml); stored or coerced to a number.
     year: optionalInt,
-    designers: z.array(z.enum(["nh", "ab"])).default(["nh", "ab"]),
+    /** Shown under Client / Année; names in DESIGNERS (lib/projects.ts). */
+    designers: z.preprocess(
+      unset,
+      z.array(z.enum(["nh", "ab", "fg", "as"])).default([])
+    ),
     media: z.array(mediaItem).default([]),
     related: z.array(reference("projets")).default([]),
     /** Lines shown under Client / Année, e.g. "Format : 21 x 30 cm, relié". */

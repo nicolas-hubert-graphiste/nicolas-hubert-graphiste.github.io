@@ -4,10 +4,24 @@ import type { Locale } from "@/i18n/ui";
 import { CATEGORIES, type Category } from "@/lib/categories";
 export { CATEGORIES, type Category };
 
+/**
+ * Names for the `designers` field, in the order they are listed on a project
+ * page. Keep in sync with the schema and public/admin/config.yml.
+ */
 export const DESIGNERS = {
   nh: "Nicolas Hubert",
   ab: "Amélina Bouchez",
+  fg: "Francesca Guagliardo",
+  as: "Aïcha Sangaré",
 } as const;
+export type Designer = keyof typeof DESIGNERS;
+
+/** A project's designers by name, in the fixed order above. */
+export function designerNames(projet: Projet): string[] {
+  return (Object.keys(DESIGNERS) as Designer[])
+    .filter((id) => projet.data.designers.includes(id))
+    .map((id) => DESIGNERS[id]);
+}
 
 export type Projet = CollectionEntry<"projets">;
 export type Client = CollectionEntry<"clients">;

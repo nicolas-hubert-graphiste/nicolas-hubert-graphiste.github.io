@@ -150,14 +150,18 @@ collections:
         label: Graphistes
         widget: select
         multiple: true
+        required: false
         default: [nh, ab]
+        hint: "Affichés automatiquement sous « Client » et « Année » (« Graphistes : … »). Si rien n’est coché, la ligne n’apparaît pas."
         options:
           - { label: Nicolas Hubert, value: nh }
           - { label: Amélina Bouchez, value: ab }
+          - { label: Francesca Guagliardo, value: fg }
+          - { label: Aïcha Sangaré, value: as }
       - name: body
         label: Texte
         widget: markdown
-        hint: "Description, puis la ligne des dates. « Client » et « Année » sont ajoutés automatiquement."
+        hint: "Description, puis la ligne des dates. « Client », « Année » et « Graphistes » sont ajoutés automatiquement."
         buttons: [bold, italic, link]
         editor_components: []
         modes: [rich_text, raw]
