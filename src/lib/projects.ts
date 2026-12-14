@@ -30,13 +30,23 @@ export function isCategory(value: string): value is Category {
   return (CATEGORIES as readonly string[]).includes(value);
 }
 
-/** Year desc, then manual order, then title. Undefined years sort last. */
+/** A project's place at the top of its section index: `order` above 0, else none. */
+const positionOf = (projet: Projet) =>
+  projet.data.order > 0 ? projet.data.order : Infinity;
+
+/**
+ * Numbered projects first (1, 2, 3…), whatever their year; then the others by
+ * year desc, then title. Equal numbers fall back to the same year and title
+ * rule. Undefined years sort last.
+ */
 export function sortProjects(entries: Projet[]): Projet[] {
   return [...entries].sort((a, b) => {
+    const pa = positionOf(a);
+    const pb = positionOf(b);
+    if (pa !== pb) return pa - pb;
     const ya = a.data.year ?? -Infinity;
     const yb = b.data.year ?? -Infinity;
     if (ya !== yb) return yb - ya;
-    if (a.data.order !== b.data.order) return a.data.order - b.data.order;
     return a.data.title.localeCompare(b.data.title, "fr");
   });
 }
