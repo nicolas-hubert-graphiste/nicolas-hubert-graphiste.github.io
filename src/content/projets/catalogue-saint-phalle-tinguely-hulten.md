@@ -6,15 +6,12 @@ categories:
 year: '2025'
 designers:
   - nh
+  - fg
 credits: |-
   Édition : Éditions du centre Pompidou, 
   en co-édition avec la RmnGrandPalais
   Format : 21 x 30 cm, relié, 336 pages
   Direction d’ouvrage : Sophie Duplaix
-  Coordination éditoriale : 
-  Geneviève Munier
-  En collaboration 
-  avec Francesca Guagliardo
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/NSPJTPH_cat1.xlarge.jpg
     cover: true
