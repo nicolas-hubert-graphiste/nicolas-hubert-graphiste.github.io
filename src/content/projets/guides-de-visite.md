@@ -7,6 +7,7 @@ categories:
 year: '2018'
 designers:
   - nh
+  - ab
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-36fae2f8631b.original.jpg
     cover: true
