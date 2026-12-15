@@ -7,7 +7,8 @@ year: '2025'
 designers:
   - nh
   - ab
-credits: Création d'une typographie exclusive par Francesca Guagliardo
+  - fg
+credits: Création d'une typographie exclusive
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-f72b251cb6d7.original.jpg
     cover: true
