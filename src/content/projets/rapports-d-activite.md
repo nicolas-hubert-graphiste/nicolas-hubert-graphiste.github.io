@@ -7,6 +7,7 @@ year: '2023'
 designers:
   - nh
   - ab
+  - fg
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/RA_MAD24_1.xlarge.jpg
     cover: false
