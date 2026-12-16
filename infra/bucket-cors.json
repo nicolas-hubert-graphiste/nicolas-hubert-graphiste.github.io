@@ -1,0 +1,19 @@
+{
+  "CORSRules": [
+    {
+      "ID": "cms-browser-uploads",
+      "AllowedHeaders": ["*"],
+      "AllowedMethods": ["GET", "PUT", "DELETE", "HEAD"],
+      "AllowedOrigins": [
+        "https://ateliernhab.fr",
+        "https://www.ateliernhab.fr",
+        "https://nicolashubert-graphiste.com",
+        "https://www.nicolashubert-graphiste.com",
+        "https://nicolas-hubert-graphiste.github.io",
+        "http://localhost:4321"
+      ],
+      "ExposeHeaders": ["ETag"],
+      "MaxAgeSeconds": 3600
+    }
+  ]
+}

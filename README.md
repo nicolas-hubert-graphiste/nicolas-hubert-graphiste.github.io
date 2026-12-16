@@ -9,7 +9,7 @@ CMS; every save is a commit that redeploys the site.
 | Framework | [Astro](https://astro.build) (static output) + React islands, Tailwind CSS v4                                     |
 | CMS       | [Sveltia CMS](https://sveltiacms.app) at `/admin/`, GitHub backend                                                |
 | Media     | Existing S3 bucket `nicolashubert-graphiste-production` (uploads from the CMS, WebP ≤ 2400 px)                    |
-| Hosting   | GitHub Pages via `.github/workflows/deploy.yml`, custom domain `nicolashubert-graphiste.com`                      |
+| Hosting   | GitHub Pages via `.github/workflows/deploy.yml`, custom domain `ateliernhab.fr`                                   |
 | Languages | French at `/`, English at `/en/` (UI strings in `src/i18n/ui.ts`; CMS content French with optional `*_en` fields) |
 
 ## Develop
@@ -37,5 +37,5 @@ edit content without the GitHub login (Chrome/Edge).
 ## One-time setup still required
 
 1. **CMS login:** deploy [sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth) to Cloudflare Workers, create a GitHub OAuth App owned by the `nicolas-hubert-graphiste` org (callback `https://<worker>/callback`), set `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `ALLOWED_DOMAINS` on the worker, then put the worker URL in `backend.base_url` of `public/admin/config.yml`.
-2. **S3:** create a bucket-scoped IAM user (Get/Put/List/DeleteObject), add a public-read bucket policy and a CORS rule for `https://nicolashubert-graphiste.com` and `http://localhost:4321` (`GET, PUT, DELETE, HEAD`, all headers). Fill `region` and `access_key_id` in `config.yml`. The secret key is entered once in the CMS UI, never committed.
-3. **GitHub Pages:** Settings → Pages → Source “GitHub Actions”; add the custom domain and `public/CNAME` at cutover.
+2. **S3:** create a bucket-scoped IAM user (Get/Put/List/DeleteObject), add a public-read bucket policy and the CORS rule in `infra/bucket-cors.json` (the site's addresses and `http://localhost:4321`; `GET, PUT, DELETE, HEAD`, all headers). Fill `region` and `access_key_id` in `config.yml`. The secret key is entered once in the CMS UI, never committed.
+3. **GitHub Pages:** Settings → Pages → Source “GitHub Actions”; add the custom domain `ateliernhab.fr` at cutover (no `CNAME` file: a GitHub Actions deployment ignores it).

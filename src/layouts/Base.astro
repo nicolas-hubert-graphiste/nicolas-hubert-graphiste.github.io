@@ -37,7 +37,7 @@ const tr = t(locale);
 const pageTitle = title ? `${title} — ${tr("siteTitle")}` : tr("siteTitle");
 const currentPath = Astro.url.pathname;
 const bare = stripLocale(currentPath);
-const site = Astro.site ?? new URL("https://nicolashubert-graphiste.com");
+const site = Astro.site ?? new URL("https://ateliernhab.fr");
 const canonical = new URL(currentPath, site);
 const alternate = new URL(localePath(otherLocale(locale), bare), site);
 ---
