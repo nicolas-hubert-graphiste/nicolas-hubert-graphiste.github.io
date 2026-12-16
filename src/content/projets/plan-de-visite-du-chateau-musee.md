@@ -5,7 +5,6 @@ categories:
   - identite
 year: '2026'
 designers:
-  - nh
   - ab
   - fg
 media:
