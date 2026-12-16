@@ -7,6 +7,7 @@ year: '2026'
 designers:
   - nh
   - ab
+  - fg
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-493c874cc8ef.original.jpg
     cover: true
@@ -32,4 +33,4 @@ order: 0
 draft: false
 ---
 
-Conception graphique du document, dessin du plan et création des pictogrammes avec Francesca Guagliardo, typographe
+Conception graphique du document, dessin du plan et création des pictogrammes
