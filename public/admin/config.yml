@@ -18,8 +18,8 @@ backend:
     uploadMedia: "Médias : ajout {{path}}"
     deleteMedia: "Médias : suppression {{path}}"
 
-site_url: https://nicolashubert-graphiste.com
-display_url: https://nicolashubert-graphiste.com
+site_url: https://ateliernhab.fr
+display_url: https://ateliernhab.fr
 locale: fr
 
 # Don't write empty optional fields into the content files (keeps them clean

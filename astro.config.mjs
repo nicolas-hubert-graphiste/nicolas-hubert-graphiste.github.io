@@ -48,7 +48,7 @@ export default defineConfig({
       "nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com",
     ],
   },
-  site: "https://nicolashubert-graphiste.com",
+  site: "https://ateliernhab.fr",
   output: "static",
   trailingSlash: "always",
   prefetch: { prefetchAll: true, defaultStrategy: "hover" },
