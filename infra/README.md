@@ -35,9 +35,16 @@ The GitHub App "NH & AB graphistes CMS" (installed only on this repository) is o
 | Setting            | Value                                                                                                                                  |
 | ------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
 | Public read        | Paperclip objects (`projet_assets/`, `home_images/`) via per-object ACLs; `cms/*` via the bucket policy `PublicReadCmsUploads`         |
-| CORS               | `cms-browser-uploads`: GET/PUT/DELETE/HEAD from the site, `www.`, the github.io address and `localhost:4321`                           |
+| CORS               | `cms-browser-uploads` in `bucket-cors.json`: GET/PUT/DELETE/HEAD from the site's addresses and `localhost:4321` (apply command below)  |
 | Event notification | uploads under `cms/` → Lambda `nh-image-variants` (writes medium/large/xlarge JPEGs with width/height metadata, see `image-variants/`) |
 | Backup             | full copy 2026-11-11 in `~/Backups/nicolashubert-graphiste-production-2026-11-11`                                                      |
+
+The CORS rule lists every address the CMS can run on. After changing
+`bucket-cors.json` (a new domain, for instance), apply it with:
+
+```bash
+aws s3api put-bucket-cors --bucket nicolashubert-graphiste-production --cors-configuration file://infra/bucket-cors.json
+```
 
 ## Legacy, to retire
 

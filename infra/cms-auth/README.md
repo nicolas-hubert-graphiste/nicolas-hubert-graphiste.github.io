@@ -14,7 +14,7 @@ running on AWS Lambda behind a thin adapter (`index.mjs`).
 | GitHub App    | "NH & AB graphistes CMS", owned by the `nicolas-hubert-graphiste` org, installed only on this repository; Contents read/write, Email addresses read-only; callback `<URL>/callback`; user tokens do not expire             |
 | Client ID     | `Iv23lijoYar5NGYSEenp` (function environment, not secret)                                                                                                                                                                  |
 | Client secret | SSM SecureString `/projects/nicolas-hubert/cms-auth/github-client-secret` (only in AWS)                                                                                                                                    |
-| Allowed sites | the domain, `www.`, the github.io address, `localhost` (plus `cms.netlify.com`, which Sveltia sends as its site ID on localhost)                                                                                           |
+| Allowed sites | `ateliernhab.fr`, the old `.com` domain, each with `www.`, the github.io address, `localhost` (plus `cms.netlify.com`, which Sveltia sends as its site ID on localhost)                                                    |
 | Token reach   | only the repositories the GitHub App is installed on (this one), and only what the signed-in person may do there. `auth_scope: public_repo` in the CMS config is required by Sveltia but ignored by GitHub for GitHub Apps |
 
 ## Why a GitHub App, not an OAuth app
@@ -47,5 +47,6 @@ The function picks it up on its next cold start (within minutes, or redeploy).
 
 ## After the domain switch
 
-Change the GitHub App's homepage URL to the real domain. Nothing else changes:
-the callback is the Lambda URL, and the domain is already allowed.
+Change the GitHub App's homepage URL to `https://ateliernhab.fr`. Nothing else
+changes: the callback is the Lambda URL, and `ALLOWED_DOMAINS` in `deploy.sh`
+already lists the domain (redeploy after editing that list).
