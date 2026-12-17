@@ -1,5 +1,5 @@
 ---
-title: Reflets d'une collection
+title: Reflets d’une collection
 client: musee-des-impressionnismes-giverny
 categories:
   - edition
@@ -59,4 +59,4 @@ order: 0
 draft: false
 ---
 
-Catalogue d'exposition
+Catalogue d’exposition
