@@ -1,5 +1,5 @@
 ---
-title: “Là où commence le jour”, communication
+title: Communication “Là où commence le jour”
 client: lam-villeneuve-d-ascq
 categories:
   - identite
