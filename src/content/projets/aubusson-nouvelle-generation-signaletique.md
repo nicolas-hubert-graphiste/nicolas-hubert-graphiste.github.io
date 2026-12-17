@@ -1,5 +1,5 @@
 ---
-title: Aubusson nouvelle génération, signalétique
+title: Signalétique “Aubusson nouvelle génération”
 client: musees-d-angers
 categories:
   - signaletique
@@ -32,4 +32,4 @@ order: 0
 draft: false
 ---
 
-Exposition d'œuvres contemporaines de la collection de la Cité internationale de la tapisserie
+Exposition d’œuvres contemporaines de la collection de la Cité internationale de la tapisserie
