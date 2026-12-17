@@ -1,5 +1,5 @@
 ---
-title: L'expérience du portrait
+title: L’expérience du portrait
 client: lam-villeneuve-d-ascq
 categories:
   - edition
@@ -34,4 +34,4 @@ order: 0
 draft: false
 ---
 
-Journal d'une exposition de la photographe Marie-Noëlle Boutin.
+Journal d’une exposition de la photographe Marie-Noëlle Boutin
