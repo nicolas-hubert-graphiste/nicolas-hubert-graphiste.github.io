@@ -29,5 +29,4 @@ order: 0
 draft: false
 ---
 
-Identité et communication de l'exposition
-Avril à septembre 2015
+Identité et communication de l’exposition
