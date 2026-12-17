@@ -1,5 +1,5 @@
 ---
-title: Signalétique de la collection d’art moderne du LaM
+title: Signalétique de la collection d’art moderne
 client: lam-villeneuve-d-ascq
 categories:
   - signaletique
