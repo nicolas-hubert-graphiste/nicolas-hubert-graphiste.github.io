@@ -1,5 +1,5 @@
 ---
-title: Desplanques / Loriquet
+title: Desplanques/Loriquet
 client: editions-d-artistes
 categories:
   - edition
