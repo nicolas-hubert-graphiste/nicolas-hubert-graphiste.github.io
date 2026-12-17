@@ -1,5 +1,5 @@
 ---
-title: Rapports d'activité
+title: Rapports d’activité
 client: mad
 categories:
   - edition
@@ -108,4 +108,4 @@ order: 0
 draft: false
 ---
 
-Conception des rapports d'activité des Arts Décoratifs depuis 2002
+Conception des rapports d’activité des Arts Décoratifs depuis 2002
