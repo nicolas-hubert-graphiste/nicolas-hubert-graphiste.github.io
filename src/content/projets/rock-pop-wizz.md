@@ -1,5 +1,5 @@
 ---
-title: Rock! Pop! Wizz!
+title: Rock ! Pop ! Wizz !
 client: musee-de-la-bande-dessinee
 categories:
   - signaletique
