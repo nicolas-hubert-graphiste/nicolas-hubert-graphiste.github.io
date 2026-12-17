@@ -1,5 +1,5 @@
 ---
-title: Monet, chefs-d'œuvre
+title: Monet, chefs-d’œuvre
 client: editions-hazan
 categories:
   - edition
@@ -34,4 +34,4 @@ order: 0
 draft: false
 ---
 
-Ouvrage publié à l'occasion de l'exposition d'ouverture du Musée Mer Marine de Bordeaux
+Ouvrage publié à l’occasion de l’exposition d’ouverture du Musée Mer Marine de Bordeaux
