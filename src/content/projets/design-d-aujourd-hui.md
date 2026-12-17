@@ -1,5 +1,5 @@
 ---
-title: Design d'aujourd'hui
+title: Design d’aujourd'hui
 client: dunod
 categories:
   - edition
@@ -42,4 +42,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'Observeur du design 2018
+Catalogue de l’Observeur du design 2018
