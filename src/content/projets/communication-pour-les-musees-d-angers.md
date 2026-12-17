@@ -1,5 +1,5 @@
 ---
-title: Communication pour les musées d'Angers
+title: Communication pour les musées d’Angers
 client: musees-d-angers
 categories:
   - identite
@@ -44,5 +44,5 @@ order: 0
 draft: false
 ---
 
-Conception de l'identité globale des documents de communication des musées
+Conception de l’identité globale des documents de communication des musées
 Depuis 2019
