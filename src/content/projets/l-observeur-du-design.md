@@ -1,5 +1,5 @@
 ---
-title: L'observeur du design
+title: L’observeur du design
 client: apci
 categories:
   - signaletique
@@ -119,4 +119,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique depuis 2006 de L'Observeur du design, manifestation annuelle récompensant les meilleures créations du design français
+Identité graphique depuis 2006 de L’Observeur du design, manifestation annuelle récompensant les meilleures créations du design français
