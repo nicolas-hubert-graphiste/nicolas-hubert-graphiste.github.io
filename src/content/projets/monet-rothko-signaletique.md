@@ -1,5 +1,5 @@
 ---
-title: Monet / Rothko, signalétique
+title: Signalétique “Monet/Rothko”
 client: musee-des-impressionnismes-giverny
 categories:
   - signaletique
@@ -33,4 +33,4 @@ order: 0
 draft: false
 ---
 
-Signalétique et communication de l'exposition “Monet / Rothko”
+Signalétique et communication de l’exposition “Monet/Rothko”
