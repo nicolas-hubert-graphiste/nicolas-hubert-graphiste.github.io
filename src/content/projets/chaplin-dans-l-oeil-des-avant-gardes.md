@@ -1,5 +1,5 @@
 ---
-title: Chaplin dans l'œil des avant-gardes
+title: Chaplin dans l’œil des avant-gardes
 client: musee-d-arts-de-nantes
 categories:
   - identite
@@ -46,5 +46,5 @@ order: 0
 draft: false
 ---
 
-Identité graphique et conception de la communication de l'exposition.
-Campagne lauréate du Prix de la communication culturelle Cap'Com 2020.
+Identité graphique et conception de la communication de l’exposition.
+Campagne lauréate du Prix de la communication culturelle Cap’Com 2020.
