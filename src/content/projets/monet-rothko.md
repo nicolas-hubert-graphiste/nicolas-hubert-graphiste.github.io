@@ -1,5 +1,5 @@
 ---
-title: Communication “Monet / Rothko”
+title: Communication “Monet/Rothko”
 client: musee-des-impressionnismes-giverny
 categories:
   - identite
@@ -28,4 +28,4 @@ order: 0
 draft: false
 ---
 
-Communication et signalétique de l’exposition “Monet / Rothko”
+Communication et signalétique de l’exposition “Monet/Rothko”
