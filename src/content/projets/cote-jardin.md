@@ -1,5 +1,5 @@
 ---
-title: Communication Côté jardin
+title: Communication “Côté jardin”
 client: musee-des-impressionnismes-giverny
 categories:
   - identite
@@ -27,4 +27,4 @@ order: 0
 draft: false
 ---
 
-Campagne de communication de l'exposition “Côté jardin”
+Campagne de communication de l’exposition “Côté jardin”
