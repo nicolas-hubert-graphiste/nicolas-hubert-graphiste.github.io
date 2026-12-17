@@ -1,5 +1,5 @@
 ---
-title: L'impressionnisme et les Américains
+title: L’impressionnisme et les Américains
 client: musee-des-impressionnismes-giverny
 categories:
   - archives
@@ -42,5 +42,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique de l'exposition
-Mars à juin 2014
+Identité graphique de l’exposition
