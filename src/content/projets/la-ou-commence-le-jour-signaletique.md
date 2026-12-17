@@ -1,5 +1,5 @@
 ---
-title: “Là où commence le jour”, signalétique
+title: Signalétique “Là où commence le jour”
 client: lam-villeneuve-d-ascq
 categories:
   - signaletique
