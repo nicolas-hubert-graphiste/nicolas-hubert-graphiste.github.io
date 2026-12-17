@@ -1,27 +1,32 @@
 ---
-title: L'âme a-t-elle un visage ?
+title: L’âme a-t-elle un visage ?
 client: paris-musees
 categories:
   - archives
-year: 2014
+year: '2014'
 designers:
   - nh
+credits: |-
+  Format : 19 x 28 cm, 96 pages, couverture avec bandeau amovible
+  En collaboration avec Virginie Poilièvre
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/quirit1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
     layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/quirit2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/quirit3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
-credits: "Format : 19 x 28 cm, 96 pages, couverture avec bandeau amovible"
+order: 0
+draft: false
 ---
 
-Catalogue d'une exposition à la Maison de Victor Hugo (en collaboration avec Virginie Poilièvre)
-2014
+Catalogue d’une exposition à la Maison de Victor Hugo
