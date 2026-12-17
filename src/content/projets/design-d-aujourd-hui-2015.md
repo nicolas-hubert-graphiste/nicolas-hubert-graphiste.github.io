@@ -1,36 +1,41 @@
 ---
-title: Design d'aujourd'hui
+title: Design d’aujourd’hui
 client: dunod
 categories:
   - archives
-year: 2015
+year: '2015'
 designers:
   - nh
   - ab
+credits: 'Format : 16,5 x 23,5 cm, broché, 240 pages'
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_1.xlarge.jpg
     cover: true
+    layout: full
     width: 2560
     height: 1707
-    layout: full
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_2.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_3.xlarge.jpg
+    cover: false
+    layout: half
     width: 2560
     height: 1707
-    layout: half
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_4.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
     layout: full
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_5.xlarge.jpg
     width: 2560
     height: 1707
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/design_aujourdhui15_5.xlarge.jpg
+    cover: false
     layout: half
-credits: "Format : 16,5 x 23,5 cm, broché, 240 pages"
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
-Catalogue de l'Observeur du design 2015
-2015
+Catalogue de l’Observeur du design 2015
