@@ -1,5 +1,5 @@
 ---
-title: Dans l'atelier
+title: Dans l’atelier
 client: paris-musees
 categories:
   - edition
@@ -34,4 +34,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition du Petit Palais
+Catalogue de l’exposition du Petit Palais
