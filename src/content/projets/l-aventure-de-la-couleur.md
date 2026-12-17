@@ -1,5 +1,5 @@
 ---
-title: L'aventure de la couleur
+title: L’aventure de la couleur
 client: centre-pompidou-metz
 categories:
   - archives
@@ -31,5 +31,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique de l'exposition
-Février 2018 à juillet 2019
+Identité graphique de l’exposition
