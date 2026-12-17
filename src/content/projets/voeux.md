@@ -3,38 +3,42 @@ title: Vœux
 client: snel
 categories:
   - archives
-year: 2014
+year: '2014'
 designers:
   - nh
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/snel14_1.xlarge.jpg
     cover: true
-    width: 2560
-    height: 1707
+    layout: full
     caption: |-
       Carte de vœux
       15 x 15 cm, impression sur calque
-    layout: full
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/snel14_2.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: |-
       Carte de vœux
       15 x 15 cm, impression sur calque
-    layout: half
+    width: 2560
+    height: 1707
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/snel14_3.xlarge.jpg
-    width: 2560
-    height: 1707
+    cover: false
+    layout: half
     caption: |-
       Carte de vœux
       15 x 15 cm, impression sur calque
-    layout: half
-  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/snel14_4.xlarge.jpg
     width: 2560
     height: 1707
-    caption: Agenda
+  - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/snel14_4.xlarge.jpg
+    cover: false
     layout: full
+    caption: Agenda
+    width: 2560
+    height: 1707
+order: 0
+draft: false
 ---
 
-Carte de vœux et déclinaisons pour l'imprimerie Snel à Liège (Belgique)
-2014
+Carte de vœux et déclinaisons pour l’imprimerie Snel à Liège (Belgique)
