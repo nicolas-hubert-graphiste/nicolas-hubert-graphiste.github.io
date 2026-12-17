@@ -1,5 +1,5 @@
 ---
-title: catalogue Côté jardin
+title: Catalogue Côté jardin
 client: musee-des-impressionnismes-giverny
 categories:
   - edition
