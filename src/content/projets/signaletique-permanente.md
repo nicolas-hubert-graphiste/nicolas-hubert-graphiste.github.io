@@ -1,5 +1,5 @@
 ---
-title: Signalétique permanente LaM art moderne
+title: Signalétique de la collection d’art moderne du LaM
 client: lam-villeneuve-d-ascq
 categories:
   - signaletique
@@ -37,4 +37,4 @@ order: 0
 draft: false
 ---
 
-Conception de la signalétique permanente des salles d'art moderne du musée
+Conception de la signalétique permanente des salles d’art moderne du musée
