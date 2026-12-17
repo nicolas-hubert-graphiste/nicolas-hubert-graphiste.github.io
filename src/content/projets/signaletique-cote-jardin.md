@@ -1,5 +1,5 @@
 ---
-title: Signalétique Côté Jardin
+title: Signalétique “Côté Jardin”
 client: musee-des-impressionnismes-giverny
 categories:
   - signaletique
@@ -27,4 +27,4 @@ order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Côté jardin”
+Signalétique de l’exposition “Côté jardin”
