@@ -1,5 +1,5 @@
 ---
-title: Exposition Gérard Garouste
+title: Signalétique “Gérard Garouste”
 client: centre-pompidou
 categories:
   - signaletique
@@ -75,4 +75,4 @@ order: 0
 draft: false
 ---
 
-Conception graphique de la signalétique
+Conception graphique de la signalétique de l’exposition monographique
