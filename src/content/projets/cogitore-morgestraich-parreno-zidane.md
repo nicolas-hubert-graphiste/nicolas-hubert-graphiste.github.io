@@ -1,5 +1,5 @@
 ---
-title: Cogitore, “Morgestraich” / Parreno, “Zidane”
+title: Cogitore, “Morgestraich” – Parreno, “Zidane”
 client: philharmonie
 categories:
   - signaletique
