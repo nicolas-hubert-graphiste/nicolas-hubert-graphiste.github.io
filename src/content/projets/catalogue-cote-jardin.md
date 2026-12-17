@@ -1,5 +1,5 @@
 ---
-title: Catalogue Côté jardin
+title: Catalogue “Côté jardin”
 client: musee-des-impressionnismes-giverny
 categories:
   - edition
@@ -42,4 +42,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition du musée des impressionnismes Giverny, co-édition RMN-GrandPalais
+Catalogue de l’exposition du musée des impressionnismes Giverny, co-édition RMN-GrandPalais
