@@ -1,5 +1,5 @@
 ---
-title: 40 ans de l'artothèque
+title: 40 ans de l’artothèque
 client: musees-d-angers
 categories:
   - identite
@@ -35,4 +35,4 @@ order: 0
 draft: false
 ---
 
-Communication et signalétique pour les 40 ans de l'artothèque d'Angers
+Communication et signalétique pour les 40 ans de l’artothèque d’Angers
