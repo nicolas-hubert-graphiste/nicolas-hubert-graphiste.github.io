@@ -1,5 +1,5 @@
 ---
-title: Musées & reconstruction
+title: Musées & Reconstruction
 client: musee-de-vassogne
 categories:
   - identite
