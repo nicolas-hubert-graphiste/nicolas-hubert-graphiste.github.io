@@ -1,5 +1,5 @@
 ---
-title: La belle aventure de l'océan
+title: La belle aventure de l’océan
 client: dunod
 categories:
   - edition
