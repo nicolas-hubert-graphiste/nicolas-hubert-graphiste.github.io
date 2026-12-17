@@ -1,5 +1,5 @@
 ---
-title: Catalogue Gérard Garouste
+title: Catalogue “Gérard Garouste”
 client: centre-pompidou
 categories:
   - edition
@@ -69,4 +69,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de la rétrospective Gérard Garouste
+Catalogue de la rétrospective “Gérard Garouste”
