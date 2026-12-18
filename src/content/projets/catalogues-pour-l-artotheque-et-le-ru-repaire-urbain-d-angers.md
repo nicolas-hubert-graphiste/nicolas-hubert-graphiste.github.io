@@ -1,5 +1,5 @@
 ---
-title: Catalogues pour l'artothèque et le RU (Repaire Urbain) d'Angers
+title: Catalogues pour l’artothèque et le RU (Repaire Urbain) d’Angers
 client: musees-d-angers
 categories:
   - edition
@@ -35,5 +35,5 @@ order: 0
 draft: false
 ---
 
-Catalogues publiés à l'occasion des expositions de l'artothèque d'Angers, lieu dédié à la photographie et à l'art contemporain
+Catalogues publiés à l’occasion des expositions de l’artothèque d’Angers, lieu dédié à la photographie et à l’estampe contemporaines
 Depuis 2020
