@@ -30,6 +30,8 @@ media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-c10c776770c2.original.jpg
     cover: false
     layout: full
+related:
+  - la-ou-commence-le-jour
 order: 0
 draft: false
 ---
