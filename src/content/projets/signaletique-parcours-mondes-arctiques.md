@@ -8,7 +8,7 @@ designers:
   - nh
   - ab
   - fg
-credits: Création d'une typographie exclusive
+credits: Création d’une typographie exclusive
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-f72b251cb6d7.original.jpg
     cover: true
@@ -41,6 +41,8 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - plan-de-visite-du-chateau-musee
 order: 0
 draft: false
 ---
