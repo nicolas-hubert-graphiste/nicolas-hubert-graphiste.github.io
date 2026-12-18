@@ -48,4 +48,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique de l'exposition “Japonismes/Impressionnismes” et de l'accrochage “Hiramatsu à Giverny”
+Identité graphique de l’exposition “Japonismes/Impressionnismes” et de l’accrochage “Hiramatsu à Giverny”
