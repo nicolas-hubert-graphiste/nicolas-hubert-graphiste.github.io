@@ -42,4 +42,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique de l'exposition co-produite par le musée d'Orsay
+Identité graphique et signalétique de l’exposition
