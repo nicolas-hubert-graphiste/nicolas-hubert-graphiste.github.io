@@ -45,6 +45,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - la-ou-commence-le-jour-signaletique
 order: 0
 draft: false
 ---
