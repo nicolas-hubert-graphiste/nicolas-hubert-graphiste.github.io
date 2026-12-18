@@ -37,8 +37,10 @@ media:
     caption: Livret de l'exposition
     width: 2560
     height: 1707
+related:
+  - catalogues-pour-l-artotheque-et-le-ru-repaire-urbain-d-angers
 order: 0
 draft: false
 ---
 
-Identité, communication et signalétique d'une exposition collective au Repaire Urbain
+Identité, communication et signalétique d’une exposition collective au Repaire Urbain
