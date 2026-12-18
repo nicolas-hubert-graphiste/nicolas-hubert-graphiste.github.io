@@ -8,7 +8,7 @@ designers:
   - nh
 credits: |-
   Scénographie : Anthony Lelonge
-  Fabrication et pose de la signalétique : L'Atelier
+  Fabrication et pose de la signalétique : L’Atelier
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/verdier3.xlarge.jpg
     cover: true
@@ -30,6 +30,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - le-tresor-retrouve-du-roi-soleil
 order: 0
 draft: false
 ---
