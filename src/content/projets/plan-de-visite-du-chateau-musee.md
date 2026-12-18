@@ -28,6 +28,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - signaletique-parcours-mondes-arctiques
 order: 0
 draft: false
 ---
