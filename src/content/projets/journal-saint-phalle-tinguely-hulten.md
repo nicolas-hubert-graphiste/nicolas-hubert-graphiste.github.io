@@ -43,6 +43,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - catalogue-saint-phalle-tinguely-hulten
 order: 3
 draft: false
 ---
