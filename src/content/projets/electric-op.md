@@ -27,8 +27,11 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - archipel
+  - pierrick-sorin
 order: 0
 draft: false
 ---
 
-Identité graphique et communication de cette exposition qui fait le lien entre l'art optique des années 1960 et l'art vidéo et informatique.
+Identité graphique et communication de cette exposition qui fait le lien entre l’art optique des années 1960 et l’art vidéo et informatique.
