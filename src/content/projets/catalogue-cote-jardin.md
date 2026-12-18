@@ -38,6 +38,9 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - cote-jardin
+  - signaletique-cote-jardin
 order: 0
 draft: false
 ---
