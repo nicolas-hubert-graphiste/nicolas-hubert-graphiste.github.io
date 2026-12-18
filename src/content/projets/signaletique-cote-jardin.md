@@ -23,6 +23,9 @@ media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-a55d79b58e82.original.jpg
     cover: false
     layout: full
+related:
+  - catalogue-cote-jardin
+  - cote-jardin
 order: 0
 draft: false
 ---
