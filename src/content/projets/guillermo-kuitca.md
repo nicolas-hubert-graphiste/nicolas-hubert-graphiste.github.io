@@ -43,4 +43,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition de l'artiste argentin
+Identité graphique et signalétique de l’exposition de l’artiste argentin
