@@ -39,8 +39,10 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - spectacles-de-la-scene-au-musee
 order: 0
 draft: false
 ---
 
-Identité graphique, signalétique et scénographie de l'exposition, musée Pincé
+Identité graphique, signalétique et scénographie de l’exposition, musée Pincé
