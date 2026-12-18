@@ -38,7 +38,7 @@ media:
     width: 2560
     height: 1707
 related:
-  - cartes-de-voeux
+  - la-plume-de-swane
 order: 0
 draft: false
 ---
