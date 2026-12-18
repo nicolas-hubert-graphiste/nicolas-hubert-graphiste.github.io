@@ -65,5 +65,4 @@ order: 0
 draft: false
 ---
 
-Conception du nouveau programme trimestriel des musées de Boulogne-sur-Mer.
-Depuis 2022
+Conception et réalisation du programme trimestriel des musées de Boulogne-sur-Mer depuis 2022
