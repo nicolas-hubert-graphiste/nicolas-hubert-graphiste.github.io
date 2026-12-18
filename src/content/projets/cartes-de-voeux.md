@@ -97,8 +97,10 @@ media:
     caption: '2022'
     width: 2570
     height: 1707
+related:
+  - affiches
 order: 0
 draft: false
 ---
 
-Réalisation depuis 2005 des cartes de vœux de l'agence de communication
+Réalisation depuis 2005 des cartes de vœux de l’agence de communication
