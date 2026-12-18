@@ -24,6 +24,8 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - monet-rothko-signaletique
 order: 0
 draft: false
 ---
