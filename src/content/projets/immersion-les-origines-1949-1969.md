@@ -7,7 +7,7 @@ year: '2023'
 designers:
   - nh
 credits: |-
-  Direction d'ouvrage : Choghakate Kazarian, Camille Lévêque-Claudet
+  Direction d’ouvrage : Choghakate Kazarian, Camille Lévêque-Claudet
   Format : 24 x 28 cm, broché, 152 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-cc4bd72eb098.original.jpg
@@ -59,4 +59,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition au musée cantonal des beaux-arts de Lausanne, en coédition avec Hazan
+Catalogue de l’exposition au musée cantonal des beaux-arts de Lausanne, en coédition avec Hazan
