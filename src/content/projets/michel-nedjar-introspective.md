@@ -1,5 +1,5 @@
 ---
-title: Campagne de communication “Michel Nedjar, Introspective”
+title: Communication “Michel Nedjar, Introspective”
 client: lam-villeneuve-d-ascq
 categories:
   - identite
@@ -29,6 +29,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - signaletique-michel-nedjar-introspective
 order: 0
 draft: false
 ---
