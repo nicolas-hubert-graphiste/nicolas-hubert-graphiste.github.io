@@ -1,5 +1,5 @@
 ---
-title: Doisneau et la musique
+title: Signalétique “Doisneau et la musique”
 client: philharmonie
 categories:
   - signaletique
@@ -56,8 +56,10 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - catalogue-doisneau-et-la-musique
 order: 0
 draft: false
 ---
 
-Identité graphique, signalétique et catalogue de l'exposition
+Identité graphique, signalétique et catalogue de l’exposition
