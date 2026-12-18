@@ -40,6 +40,7 @@ media:
     height: 1707
 related:
   - romy-schneider
+  - belmondo-le-magnifique
 order: 0
 draft: false
 ---
