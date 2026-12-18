@@ -33,6 +33,8 @@ media:
     layout: half
     width: 2570
     height: 1707
+related:
+  - guides-de-visite
 order: 0
 draft: false
 ---
