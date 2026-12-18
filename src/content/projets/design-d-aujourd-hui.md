@@ -1,5 +1,5 @@
 ---
-title: Design d’aujourd'hui
+title: Design d’aujourd’hui 2018
 client: dunod
 categories:
   - edition
