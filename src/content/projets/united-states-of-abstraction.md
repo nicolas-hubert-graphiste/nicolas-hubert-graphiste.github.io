@@ -64,4 +64,4 @@ order: 0
 draft: false
 ---
 
-Conception graphique de l'identité et de la signalétique
+Conception graphique de l’identité et de la signalétique
