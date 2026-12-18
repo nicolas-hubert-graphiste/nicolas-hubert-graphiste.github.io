@@ -58,8 +58,11 @@ media:
     caption: Cartel
     width: 2560
     height: 1707
+related:
+  - guillaume-bresson
+  - louis-xiv-par-le-bernin
 order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Horace Vernet”
+Signalétique de l’exposition “Horace Vernet”
