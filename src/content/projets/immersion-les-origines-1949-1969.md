@@ -7,8 +7,8 @@ year: '2023'
 designers:
   - nh
 credits: |-
-  Format : 24 x 28 cm, broché, 152 pages
   Direction d'ouvrage : Choghakate Kazarian, Camille Lévêque-Claudet
+  Format : 24 x 28 cm, broché, 152 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-cc4bd72eb098.original.jpg
     cover: true
