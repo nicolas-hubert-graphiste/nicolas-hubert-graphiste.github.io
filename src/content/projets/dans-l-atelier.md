@@ -25,7 +25,7 @@ media:
     layout: half
     width: 2560
     height: 1707
-  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-11a8d1b97ac5.original.jpg
+  - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-1d0567b007de.original.jpg
     cover: false
     layout: full
     width: 2560
