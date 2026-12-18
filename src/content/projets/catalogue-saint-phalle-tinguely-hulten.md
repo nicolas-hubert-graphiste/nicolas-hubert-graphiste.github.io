@@ -10,8 +10,8 @@ designers:
 credits: |-
   Édition : Éditions du centre Pompidou, 
   en co-édition avec la RmnGrandPalais
-  Format : 21 x 30 cm, relié, 336 pages
   Direction d’ouvrage : Sophie Duplaix
+  Format : 21 x 30 cm, relié, 336 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/NSPJTPH_cat1.xlarge.jpg
     cover: true
@@ -82,5 +82,5 @@ order: 2
 draft: false
 ---
 
-Catalogue de l’exposition “Niki de Saint Phalle / Jean Tinguely / Pontus Hulten”
+Catalogue de l’exposition “Niki de Saint Phalle/Jean Tinguely/Pontus Hulten”
 au Grand Palais, Paris
