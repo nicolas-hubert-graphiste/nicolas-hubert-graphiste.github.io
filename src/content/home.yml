@@ -9,9 +9,9 @@ slides:
     navColor: white
     width: 2560
     height: 1707
-  - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-828f7bde8ed2.original.jpg
-    projet: peintures-et-pastels-francais-du-mcbal
-    navColor: white
+  - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-ab2afe81dd74.original.jpg
+    projet: doisneau-et-la-musique
+    navColor: black
     width: 2560
     height: 1707
   - image: https://nicolashubert-graphiste-production.s3.amazonaws.com/home_images/extreme_hotel_home.original.jpg
