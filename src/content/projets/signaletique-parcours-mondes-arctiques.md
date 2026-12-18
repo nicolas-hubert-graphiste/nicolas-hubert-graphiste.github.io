@@ -43,6 +43,7 @@ media:
     height: 1707
 related:
   - plan-de-visite-du-chateau-musee
+  - le-musee-a-200-ans
 order: 0
 draft: false
 ---
