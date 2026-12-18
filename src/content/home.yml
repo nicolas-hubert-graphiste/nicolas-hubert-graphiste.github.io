@@ -27,7 +27,7 @@ slides:
     navColor: white
     width: 2560
     height: 1707
-  - image: https://nicolashubert-graphiste-production.s3.amazonaws.com/home_images/NSPJTPH_journal_home.original.jpg
+  - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-ab98d608b833.original.jpg
     projet: journal-saint-phalle-tinguely-hulten
     navColor: white
     width: 2560
