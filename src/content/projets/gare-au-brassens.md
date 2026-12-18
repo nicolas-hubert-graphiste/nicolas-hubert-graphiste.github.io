@@ -32,4 +32,4 @@ order: 0
 draft: false
 ---
 
-Identité visuelle et graphisme de l'exposition
+Identité visuelle de l’exposition
