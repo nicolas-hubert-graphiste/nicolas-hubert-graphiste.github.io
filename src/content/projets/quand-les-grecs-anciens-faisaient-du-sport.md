@@ -32,4 +32,4 @@ order: 0
 draft: false
 ---
 
-Ouvrage publié à l'occasion de l'exposition Olympisme au Musée du Louvre
+Ouvrage publié à l’occasion de l’exposition “Olympisme” au Musée du Louvre
