@@ -25,8 +25,11 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - horace-vernet
+  - louis-xiv-par-le-bernin
 order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Guillaume Bresson. Versailles”
+Signalétique de l’exposition “Guillaume Bresson. Versailles”
