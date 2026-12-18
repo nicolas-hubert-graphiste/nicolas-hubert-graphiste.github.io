@@ -32,8 +32,10 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - le-tresor-retrouve-du-roi-soleil
 order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition à la Galerie des Gobelins
+Identité graphique et signalétique de l’exposition à la Galerie des Gobelins
