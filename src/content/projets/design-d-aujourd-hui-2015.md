@@ -35,7 +35,6 @@ media:
     width: 2560
     height: 1707
 related:
-  - design-d-aujourd-hui-2015
   - design-d-aujourd-hui
   - l-observeur-du-design
 order: 0
