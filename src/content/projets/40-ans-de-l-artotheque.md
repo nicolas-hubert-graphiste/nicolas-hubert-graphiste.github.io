@@ -31,6 +31,8 @@ media:
     caption: Signalétique
     width: 2560
     height: 1707
+related:
+  - affiches-pour-les-musees-d-angers
 order: 0
 draft: false
 ---
