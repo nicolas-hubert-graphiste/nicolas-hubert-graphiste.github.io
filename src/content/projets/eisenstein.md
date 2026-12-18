@@ -25,8 +25,6 @@ media:
     caption: Affiches, métro Saint-Lazare
     width: 2560
     height: 1707
-related:
-  - peindre-la-nuit
 order: 0
 draft: false
 ---
