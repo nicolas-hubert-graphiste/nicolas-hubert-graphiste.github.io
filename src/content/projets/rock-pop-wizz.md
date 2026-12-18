@@ -77,8 +77,10 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - doisneau-et-la-musique
 order: 0
 draft: false
 ---
 
-Signalétique de l'exposition au musée de la BD d'Angoulême
+Signalétique de l’exposition au musée de la BD d'Angoulême
