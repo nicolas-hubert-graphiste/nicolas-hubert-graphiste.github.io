@@ -56,7 +56,7 @@ media:
     width: 2560
     height: 1707
 related:
-  - romy-schneider
+  - communication-pour-les-musees-d-angers
 order: 0
 draft: false
 ---
