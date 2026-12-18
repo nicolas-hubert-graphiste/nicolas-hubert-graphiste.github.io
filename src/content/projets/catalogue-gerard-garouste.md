@@ -7,8 +7,8 @@ year: '2022'
 designers:
   - nh
 credits: |-
+  Direction d’ouvrage : Sophie Duplaix
   Format : 22 x 28 cm, broché, 304 pages
-  Direction d'ouvrage : Sophie Duplaix
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/garouste_catal1.xlarge.jpg
     cover: true
