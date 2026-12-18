@@ -71,6 +71,8 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - catalogue-gerard-garouste
 order: 0
 draft: false
 ---
