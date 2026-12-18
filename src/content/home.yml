@@ -21,7 +21,7 @@ slides:
     height: 1707
   - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e7ad76b30684.original.jpg
     projet: l-ete-au-lam
-    navColor: white
+    navColor: black
   - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-3b6a7bef35be.original.jpg
     projet: catalogue-saint-phalle-tinguely-hulten
     navColor: white
