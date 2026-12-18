@@ -27,8 +27,11 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - chaplin-dans-l-oeil-des-avant-gardes
+  - electric-op
 order: 0
 draft: false
 ---
 
-Identité graphique et communication de l'exposition
+Identité graphique et communication de l’exposition
