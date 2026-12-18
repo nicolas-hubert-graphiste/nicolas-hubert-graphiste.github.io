@@ -23,6 +23,9 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - plan-de-visite-du-chateau-musee
+  - signaletique-parcours-mondes-arctiques
 order: 0
 draft: false
 ---
