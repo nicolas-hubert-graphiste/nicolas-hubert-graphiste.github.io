@@ -40,9 +40,10 @@ media:
     caption: "Identité graphique de l'exposition “La Mer” au musée Pincé : signalétique extérieure"
     width: 2560
     height: 1707
+related:
+  - programmes-des-musees
 order: 0
 draft: false
 ---
 
-Conception de l’identité globale des documents de communication des musées
-Depuis 2019
+Conception de l’identité globale des documents de communication des musées depuis 2019
