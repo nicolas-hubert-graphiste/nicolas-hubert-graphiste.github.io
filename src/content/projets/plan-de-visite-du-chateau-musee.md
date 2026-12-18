@@ -30,6 +30,7 @@ media:
     height: 1707
 related:
   - signaletique-parcours-mondes-arctiques
+  - le-musee-a-200-ans
 order: 0
 draft: false
 ---
