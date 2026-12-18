@@ -7,7 +7,7 @@ year: '2026'
 designers:
   - nh
 credits: |-
-  Direction d'ouvrage : Clémentine Deroudille
+  Direction d’ouvrage : Clémentine Deroudille
   Format : 19,5 x 25 cm, relié, 272 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/bebel1.xlarge.jpg
@@ -69,4 +69,4 @@ order: 1
 draft: false
 ---
 
-Catalogue de l'exposition de la Cinémathèque française édité par Albin Michel
+Catalogue de l’exposition de la Cinémathèque française édité par Albin Michel
