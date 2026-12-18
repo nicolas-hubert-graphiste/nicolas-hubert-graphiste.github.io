@@ -1,7 +1,7 @@
 slides:
   - image: https://nicolashubert-graphiste-production.s3.amazonaws.com/home_images/bebel_home.original.jpg
     projet: belmondo-le-magnifique
-    navColor: white
+    navColor: black
     width: 2560
     height: 1707
   - image: https://nicolashubert-graphiste-production.s3.amazonaws.com/home_images/verdier4.original.jpg
