@@ -42,4 +42,4 @@ order: 0
 draft: false
 ---
 
-Identité et signalétique de l'exposition “Sorolla, un peintre espagnol à Paris”
+Identité et signalétique de l’exposition “Sorolla, un peintre espagnol à Paris”
