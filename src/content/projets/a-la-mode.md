@@ -41,4 +41,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique et communication de l'exposition, qui confronte œuvres picturales et costumes du 18e siècle.
+Identité graphique et communication de l’exposition, qui confronte œuvres picturales et costumes du 18e siècle.
