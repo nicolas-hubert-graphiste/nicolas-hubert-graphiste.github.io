@@ -27,4 +27,4 @@ order: 0
 draft: false
 ---
 
-Identité visuelle et logotype d'un projet porté par l'association Musenor et le musée Vassogne portant sur les reconstructions muséales dans la région Hauts-de-France.
+Identité visuelle et logotype du projet de l’association Musenor et du musée Vassogne sur les reconstructions muséales dans la région Hauts-de-France
