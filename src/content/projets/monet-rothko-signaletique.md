@@ -29,6 +29,8 @@ media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-7296f216a442.original.jpg
     cover: false
     layout: full
+related:
+  - monet-rothko
 order: 0
 draft: false
 ---
