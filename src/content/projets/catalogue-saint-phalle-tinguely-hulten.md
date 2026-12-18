@@ -78,6 +78,8 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - journal-saint-phalle-tinguely-hulten
 order: 2
 draft: false
 ---
