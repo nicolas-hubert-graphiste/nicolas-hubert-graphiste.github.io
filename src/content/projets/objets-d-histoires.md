@@ -1,5 +1,5 @@
 ---
-title: Objets d'histoires
+title: Objets d’histoires
 client: musee-de-vassogne
 categories:
   - edition
@@ -8,8 +8,8 @@ designers:
   - nh
   - as
 credits: |-
+  Direction d’ouvrage : Sylvie-Elisabeth Grange, Stéphane Bedhome
   Format : 27 x 23,5 cm, broché, 272 pages
-  Direction d'ouvrage : Sylvie-Elisabeth Grange, Stéphane Bedhome
 media:
   - src: https://nicolashubert-graphiste-production.s3.amazonaws.com/projet_assets/objets1.xlarge.jpg
     cover: true
@@ -60,4 +60,4 @@ order: 0
 draft: false
 ---
 
-Cet ouvrage dresse un panorama de la transmission des objets d'usage par des brocanteurs, des collectionneurs et finalement des gens de musée.
+Cet ouvrage dresse un panorama de la transmission des objets d’usage par des brocanteurs, des collectionneurs et finalement des gens de musée.
