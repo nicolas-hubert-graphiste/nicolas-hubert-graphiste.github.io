@@ -38,6 +38,8 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - romy-schneider
 order: 0
 draft: false
 ---
