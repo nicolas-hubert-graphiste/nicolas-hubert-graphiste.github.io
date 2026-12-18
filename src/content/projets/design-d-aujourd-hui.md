@@ -38,6 +38,10 @@ media:
     layout: half
     width: 2560
     height: 1707
+related:
+  - l-observeur-du-design
+  - design-d-aujourd-hui-2014
+  - design-d-aujourd-hui-2015
 order: 0
 draft: false
 ---
