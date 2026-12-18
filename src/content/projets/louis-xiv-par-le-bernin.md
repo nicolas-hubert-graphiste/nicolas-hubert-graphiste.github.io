@@ -28,8 +28,11 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - guillaume-bresson
+  - horace-vernet
 order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Le génie et la majesté. Louis XIV par Le Bernin”
+Signalétique de l’exposition “Le génie et la majesté. Louis XIV par Le Bernin”
