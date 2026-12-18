@@ -52,4 +52,4 @@ order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Épreuves de la matière. La photographie contemporaine et ses métamorphoses”
+Signalétique de l’exposition “Épreuves de la matière. La photographie contemporaine et ses métamorphoses”
