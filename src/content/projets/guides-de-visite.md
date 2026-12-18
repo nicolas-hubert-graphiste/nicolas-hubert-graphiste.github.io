@@ -41,8 +41,10 @@ media:
     caption: Guide de visite
     width: 2560
     height: 1707
+related:
+  - signaletique-permanente
 order: 0
 draft: false
 ---
 
-Conception des guides de visite consacrés au réaccrochage de la collection d'art moderne et aux expositions temporaires, harmonisation graphique avec la nouvelle signalétique.
+Conception des guides de visite consacrés au réaccrochage de la collection d’art moderne et aux expositions temporaires, harmonisation graphique avec la nouvelle signalétique
