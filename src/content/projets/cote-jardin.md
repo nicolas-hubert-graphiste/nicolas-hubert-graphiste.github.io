@@ -23,6 +23,9 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - catalogue-cote-jardin
+  - signaletique-cote-jardin
 order: 0
 draft: false
 ---
