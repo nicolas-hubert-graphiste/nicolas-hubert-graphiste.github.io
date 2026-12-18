@@ -20,4 +20,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition
+Identité graphique et signalétique de l’exposition
