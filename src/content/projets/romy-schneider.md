@@ -75,8 +75,10 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - belmondo-le-magnifique
 order: 0
 draft: false
 ---
 
-Signalétique de l'exposition
+Signalétique de l’exposition
