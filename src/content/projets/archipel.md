@@ -31,8 +31,10 @@ media:
     caption: Bâche signalétique sur la façade du musée
     width: 2560
     height: 1707
+related:
+  - electric-op
 order: 0
 draft: false
 ---
 
-Identité graphique et communication de l'exposition du Fonds de dotation Jean-Jacques Lebel
+Identité graphique et communication de l’exposition du Fonds de dotation Jean-Jacques Lebel
