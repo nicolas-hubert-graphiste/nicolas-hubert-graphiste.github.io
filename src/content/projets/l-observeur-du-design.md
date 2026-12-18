@@ -115,6 +115,10 @@ media:
     caption: signalétique de l'exposition, scénographie Scénorama
     width: 2560
     height: 1707
+related:
+  - design-d-aujourd-hui-2014
+  - design-d-aujourd-hui-2015
+  - design-d-aujourd-hui
 order: 0
 draft: false
 ---
