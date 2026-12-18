@@ -1,5 +1,5 @@
 ---
-title: Affiches
+title: Campagne d’affichage
 client: association-swane
 categories:
   - identite
@@ -37,8 +37,10 @@ media:
     caption: Affiche verte
     width: 2560
     height: 1707
+related:
+  - cartes-de-voeux
 order: 0
 draft: false
 ---
 
-Campagne d'affichage, Paris et banlieue
+Campagne d’affichage, Paris et banlieue
