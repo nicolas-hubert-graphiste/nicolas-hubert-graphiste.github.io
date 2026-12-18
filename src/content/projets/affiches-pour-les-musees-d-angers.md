@@ -29,9 +29,11 @@ media:
     caption: Affiches pour l'Artothèque
     width: 2560
     height: 1707
+related:
+  - 40-ans-de-l-artotheque
+  - communication-pour-les-musees-d-angers
 order: 0
 draft: false
 ---
 
-Conception des affiches des expositions et des évènements pour les musées de la ville
-depuis 2019
+Conception des affiches des expositions et des événements pour les musées de la ville depuis 2019
