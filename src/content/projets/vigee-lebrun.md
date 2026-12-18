@@ -32,4 +32,4 @@ order: 0
 draft: false
 ---
 
-Signalétique de l'exposition “Autour de la restauration d'un pastel de Vigée-Lebrun” à la galerie d'actualité du musée d'Angers
+Signalétique de l’exposition “Autour de la restauration d'un pastel de Vigée-Lebrun” à la galerie d’actualité du musée d'Angers
