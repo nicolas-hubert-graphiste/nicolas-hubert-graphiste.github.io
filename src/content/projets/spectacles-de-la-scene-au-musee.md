@@ -30,4 +30,4 @@ order: 0
 draft: false
 ---
 
-Identité graphique, signalétique et scénographie de l'exposition, musée Pincé
+Identité graphique, signalétique et scénographie de l’exposition, musée Pincé
