@@ -57,8 +57,10 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - fabienne-verdier
 order: 0
 draft: false
 ---
 
-Identité graphique et signalétique de l'exposition-événement dans la nef du Grand Palais
+Identité graphique et signalétique de l’exposition-événement dans la nef du Grand Palais
