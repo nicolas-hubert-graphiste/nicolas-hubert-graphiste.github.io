@@ -7,7 +7,7 @@ year: '2025'
 designers:
   - nh
 credits: |-
-  Direction d'ouvrage : Anne Esnault
+  Direction d’ouvrage : Anne Esnault
   Format : 20 x 23 cm, broché, 80 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-7a3068d17ad8.original.jpg
@@ -49,4 +49,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition au musée Pincé
+Catalogue de l’exposition au musée Pincé
