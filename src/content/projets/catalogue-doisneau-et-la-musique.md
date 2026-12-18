@@ -1,5 +1,5 @@
 ---
-title: Catalogue Doisneau et la musique
+title: Catalogue “Doisneau et la musique”
 client: flammarion
 categories:
   - edition
@@ -45,8 +45,10 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - doisneau-et-la-musique
 order: 0
 draft: false
 ---
 
-Catalogue de l'exposition à la Philharmonie.
+Catalogue de l’exposition à la Philharmonie.
