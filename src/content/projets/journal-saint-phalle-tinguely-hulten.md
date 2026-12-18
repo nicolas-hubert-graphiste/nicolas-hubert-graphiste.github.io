@@ -47,5 +47,4 @@ order: 3
 draft: false
 ---
 
-Journal de l'exposition du Grand Palais, en co-édition avec la RmnGrandPalais
-Juin 2025
+Journal de l’exposition du Grand Palais, en co-édition avec la RmnGrandPalais
