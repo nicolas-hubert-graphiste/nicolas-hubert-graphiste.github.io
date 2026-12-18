@@ -42,4 +42,4 @@ order: 0
 draft: false
 ---
 
-Identité, communication et signalétique de l'exposition “Virginie Demont-Breton”
+Identité, communication et signalétique de l’exposition “Virginie Demont-Breton”
