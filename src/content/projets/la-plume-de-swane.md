@@ -44,8 +44,10 @@ media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-2c14f2955580.original.jpg
     cover: false
     layout: half
+related:
+  - affiches
 order: 0
 draft: false
 ---
 
-Direction artistique  depuis sa création (en 2003) du magazine de l'association Swane réalisé avec des enfants hospitalisés.
+Direction artistique  depuis sa création (en 2003) du magazine de l’association Swane réalisé avec des enfants hospitalisés
