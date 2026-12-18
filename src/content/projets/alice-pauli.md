@@ -7,7 +7,7 @@ year: '2025'
 designers:
   - nh
 credits: |-
-  Direction d'ouvrage : Camille Lévêque-Claudet
+  Direction d’ouvrage : Camille Lévêque-Claudet
   Format : 17 x 24 cm, broché, 200 pages
 media:
   - src: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e5fa0eb115e7.original.jpg
@@ -59,4 +59,4 @@ order: 0
 draft: false
 ---
 
-Catalogue de l'exposition “Alice Pauli. Galeriste, collectionneuse, mécène” présenté sous la forme d'un abécédaire
+Catalogue de l’exposition “Alice Pauli. Galeriste, collectionneuse, mécène” présenté sous la forme d’un abécédaire
