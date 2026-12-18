@@ -42,6 +42,8 @@ media:
     caption: Couverture du catalogue
     width: 2560
     height: 1707
+related:
+  - pierrick-sorin
 order: 0
 draft: false
 ---
