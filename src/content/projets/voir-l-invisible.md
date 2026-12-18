@@ -28,8 +28,10 @@ media:
     layout: full
     width: 2560
     height: 1707
+related:
+  - inextricabilia
 order: 0
 draft: false
 ---
 
-Identité graphique de l'exposition : communication, signalétique et album
+Identité graphique de l’exposition : communication, signalétique et album
