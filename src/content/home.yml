@@ -26,12 +26,12 @@ slides:
     height: 1707
   - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-ab2afe81dd74.original.jpg
     projet: doisneau-et-la-musique
-    navColor: black
+    navColor: white
     width: 2560
     height: 1707
   - image: https://nicolashubert-graphiste-production.s3.us-east-1.amazonaws.com/cms/2026-e7ad76b30684.original.jpg
     projet: l-ete-au-lam
-    navColor: black
+    navColor: white
   - image: https://nicolashubert-graphiste-production.s3.amazonaws.com/home_images/ElectricOp4.original.jpg
     projet: electric-op
     navColor: white
