@@ -80,7 +80,7 @@ media:
     height: 1707
 related:
   - journal-saint-phalle-tinguely-hulten
-order: 2
+order: 0
 draft: false
 ---
 
