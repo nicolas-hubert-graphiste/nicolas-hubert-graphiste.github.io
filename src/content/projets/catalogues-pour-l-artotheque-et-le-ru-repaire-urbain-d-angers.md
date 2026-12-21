@@ -3,7 +3,7 @@ title: Catalogues pour l’artothèque et le RU (Repaire Urbain) d’Angers
 client: musees-d-angers
 categories:
   - edition
-year: '2026'
+year: '2025'
 designers:
   - nh
   - ab
