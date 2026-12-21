@@ -45,7 +45,7 @@ media:
     height: 1707
 related:
   - catalogue-saint-phalle-tinguely-hulten
-order: 3
+order: 0
 draft: false
 ---
 
